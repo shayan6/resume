@@ -1,0 +1,2320 @@
+[
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - 3Y Health Founding Engineer",
+"title": "Founding Engineer",
+"co": "3Y Health",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Next.js"
+],
+"rank": 29
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - 3Y Health Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "3Y Health",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Next.js"
+],
+"rank": 9
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - 5Blue",
+"title": "Senior Full Stack Engineer",
+"co": "5Blue Software",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"Docker",
+"REST APIs",
+"MongoDB"
+],
+"rank": 32
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Ashby Product Engineering",
+"title": "Senior Software Engineer, Product Engineering",
+"co": "Ashby",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"GraphQL",
+"REST APIs",
+"CI/CD"
+],
+"rank": 21
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Ashby Staff Platform",
+"title": "Staff Platform Engineer",
+"co": "Ashby",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"Kubernetes",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Event-driven",
+"CI/CD"
+],
+"rank": 6
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Bolt Backend",
+"title": "Senior Backend Engineer",
+"co": "Bolt",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"AWS",
+"Microservices"
+],
+"rank": 33
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Bolt Fintech",
+"title": "Staff Software Engineer, Fintech",
+"co": "Bolt",
+"m": [
+"TypeScript",
+"Node.js",
+"React"
+],
+"rank": 28
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Canonical Senior Software Engineer Digital Workplace",
+"title": "Senior Software Engineer - Digital Workplace",
+"co": "Canonical",
+"m": [
+"TypeScript",
+"React",
+"SQL",
+"PostgreSQL",
+"Kubernetes"
+],
+"rank": 66
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Canonical Senior Software Engineer MAAS",
+"title": "Senior Software Engineer - MAAS",
+"co": "Canonical",
+"m": [
+"TypeScript",
+"React",
+"Docker",
+"CI/CD"
+],
+"rank": 83
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Checkout.com Senior Engineer I Payments Engineering",
+"title": "Senior Engineer I, Payments Engineering",
+"co": "Checkout.com",
+"m": [
+"Microservices"
+],
+"rank": 54
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Cornerstone Global Partners Senior Back-End Engineer",
+"title": "Senior Back-End Engineer (Europe, Middle East)",
+"co": "Cornerstone Global Partners",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"PostgreSQL",
+"Elasticsearch",
+"AWS",
+"GraphQL",
+"Event-driven"
+],
+"rank": 69
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Deel",
+"title": "Senior Full Stack Engineer",
+"co": "Deel",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Docker",
+"Kubernetes",
+"REST APIs",
+"Microservices",
+"Next.js"
+],
+"rank": 24
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Finom Senior Backend Engineer Product",
+"title": "Senior Backend Engineer - Product (Remote)",
+"co": "Finom",
+"m": [],
+"rank": null
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - G2i Senior FullStack Developer",
+"title": "Senior FullStack Developer (Moonberg)",
+"co": "G2i",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript"
+],
+"rank": 74
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Glia Conversational AI",
+"title": "Senior Software Engineer - Conversational AI",
+"co": "Glia",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Kafka",
+"Docker",
+"Kubernetes",
+"AWS",
+"CI/CD"
+],
+"rank": 1
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Glia Sudo",
+"title": "Senior Software Engineer, Sudo",
+"co": "Glia",
+"m": [
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Kafka",
+"Docker",
+"AWS",
+"Event-driven",
+"CI/CD"
+],
+"rank": 14
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - HireRight Software Engineer",
+"title": "Software Engineer (Back-end/Full-stack)",
+"co": "HireRight",
+"m": [],
+"rank": null
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Kake Senior Full Stack Engineer Remote",
+"title": "Senior Full Stack Engineer (Node/React) - Remote",
+"co": "Kake",
+"m": [
+"Node.js",
+"React",
+"SQL",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Event-driven",
+"MongoDB",
+"CI/CD"
+],
+"rank": 37
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Kevel",
+"title": "Senior Fullstack Engineer",
+"co": "Kevel",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"Docker",
+"Kubernetes",
+"AWS",
+"REST APIs",
+"CI/CD"
+],
+"rank": 7
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Kuehne Nagel",
+"title": "Senior Software Developer",
+"co": "Kuehne+Nagel",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Kafka",
+"Docker",
+"AWS",
+"REST APIs",
+"Microservices",
+"CI/CD"
+],
+"rank": 22
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Luminor Group Senior Engineer",
+"title": "Senior Engineer (Data Platform)",
+"co": "Luminor Group",
+"m": [
+"SQL",
+"Kafka",
+"Docker",
+"Kubernetes",
+"AWS",
+"Event-driven"
+],
+"rank": 51
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Microsoft Senior Software Engineer Data Platform",
+"title": "Senior Software Engineer - Data Platform",
+"co": "Microsoft",
+"m": [
+"Node.js",
+"JavaScript",
+"SQL",
+"REST APIs"
+],
+"rank": 79
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Microsoft Software Engineer 2 Native Media Platform",
+"title": "Software Engineer 2 - Native Media Platform",
+"co": "Microsoft",
+"m": [],
+"rank": null
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Monese Backend Engineer",
+"title": "Backend Engineer",
+"co": "Monese",
+"m": [
+"SQL",
+"PostgreSQL",
+"Redis",
+"Kafka",
+"Docker",
+"Kubernetes",
+"AWS",
+"REST APIs",
+"Microservices"
+],
+"rank": 46
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Moss Senior Backend Engineer",
+"title": "Senior Backend Engineer (f/m/d)",
+"co": "Moss",
+"m": [],
+"rank": null
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Netflix Full Stack Software Engineer Avatar",
+"title": "Full Stack Software Engineer (4/5), Avatar Engineering - 24-month fixed term",
+"co": "Netflix",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Kafka"
+],
+"rank": 56
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - PLACED",
+"title": "Senior Fullstack Engineer",
+"co": "PLACED",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"Docker",
+"AWS",
+"REST APIs",
+"Next.js",
+"CI/CD"
+],
+"rank": 26
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Parim",
+"title": "Senior Full-Stack Engineer (Front-End Heavy)",
+"co": "Parim Workforce Software",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Redis",
+"GraphQL",
+"REST APIs",
+"Next.js",
+"CI/CD"
+],
+"rank": 23
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Parloa",
+"title": "Senior Software Engineer",
+"co": "Parloa",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"Kafka",
+"Kubernetes",
+"AWS",
+"Microservices",
+"Event-driven",
+"MongoDB"
+],
+"rank": 47
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Playson Senior Backend Engineer",
+"title": "Senior Backend Engineer (Boosters)",
+"co": "Playson",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"PostgreSQL",
+"Kafka",
+"Kubernetes",
+"AWS",
+"Microservices",
+"MongoDB"
+],
+"rank": 11
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Relax Gaming Ltd Software Engineer",
+"title": "Software Engineer",
+"co": "Relax Gaming Ltd",
+"m": [],
+"rank": null
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Restream",
+"title": "Software Engineer - Frontend",
+"co": "Restream",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"Docker",
+"Kubernetes",
+"AWS",
+"REST APIs"
+],
+"rank": 35
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - SISU GROUP Software Engineer",
+"title": "Software Engineer",
+"co": "SISU GROUP",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL"
+],
+"rank": 53
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Scoro Back-End Software Engineer",
+"title": "Back-End Software Engineer",
+"co": "Scoro",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Redis",
+"Elasticsearch",
+"GraphQL",
+"Vue.js",
+"CI/CD",
+"PHP"
+],
+"rank": 52
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Scoro",
+"title": "Senior Back-End Software Engineer",
+"co": "Scoro",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Redis",
+"Elasticsearch",
+"GraphQL",
+"Vue.js",
+"CI/CD",
+"PHP"
+],
+"rank": 27
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Sony Music Entertainment Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Sony Music Entertainment",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Kafka",
+"Elasticsearch",
+"AWS",
+"REST APIs"
+],
+"rank": 45
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Spetsy",
+"title": "Full Stack Engineer",
+"co": "Spetsy Marketing",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Docker",
+"Kubernetes",
+"REST APIs",
+"Next.js",
+"PHP"
+],
+"rank": 39
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Upvest Senior Fullstack Engineer",
+"title": "Senior Fullstack Engineer (f/m/d)",
+"co": "Upvest",
+"m": [
+"TypeScript",
+"React",
+"SQL",
+"Docker",
+"Event-driven",
+"CI/CD"
+],
+"rank": 43
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Upvest Senior Software Engineer",
+"title": "Senior Software Engineer (f/m/d)",
+"co": "Upvest",
+"m": [
+"SQL",
+"PostgreSQL",
+"Kafka",
+"Docker",
+"Kubernetes",
+"Microservices",
+"Event-driven"
+],
+"rank": 50
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Veriff Lead Solutions Engineer",
+"title": "Lead Solutions Engineer",
+"co": "Veriff",
+"m": [],
+"rank": null
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Veriff Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Veriff",
+"m": [
+"React",
+"SQL",
+"REST APIs",
+"Event-driven",
+"CI/CD"
+],
+"rank": 85
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Wise Fincrime Reporting",
+"title": "Senior Software Engineer - Fincrime Reporting",
+"co": "Wise",
+"m": [
+"TypeScript",
+"React",
+"SQL",
+"Kafka",
+"Docker",
+"Kubernetes",
+"AWS",
+"Next.js"
+],
+"rank": 3
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Wise Full Stack",
+"title": "Senior Full Stack Developer",
+"co": "Wise",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"CI/CD"
+],
+"rank": 12
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - Wolt FullStack Engineer",
+"title": "FullStack Engineer",
+"co": "Wolt",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"MongoDB"
+],
+"rank": 94
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - edenity Senior Staff Software Engineer Ledger Remote",
+"title": "Senior/Staff Software Engineer, Ledger, Remote (Europe)",
+"co": "edenity.",
+"m": [],
+"rank": null
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - iOENT Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "iOENT",
+"m": [],
+"rank": null
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - n8n Senior Product Engineer",
+"title": "Senior Product Engineer (TS/NodeJS/Vue)",
+"co": "n8n",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"Vue.js",
+"CI/CD"
+],
+"rank": 44
+},
+{
+"dir": "root",
+"name": "Shayan Shaikh CV - n8n Staff Platform Engineer Agentic Engineering",
+"title": "Staff Platform Engineer, Agentic Engineering",
+"co": "n8n",
+"m": [
+"TypeScript",
+"Node.js",
+"JavaScript"
+],
+"rank": 75
+},
+{
+"dir": "top",
+"name": "001 Shayan Shaikh CV - Glia Senior Software Engineer Conversational AI",
+"title": "Senior Software Engineer - Conversational AI",
+"co": "Glia",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Kafka",
+"Docker",
+"Kubernetes",
+"AWS",
+"CI/CD"
+],
+"rank": 1
+},
+{
+"dir": "top",
+"name": "002 Shayan Shaikh CV - Acoru Senior Backend Engineer",
+"title": "Senior Backend Engineer",
+"co": "Acoru",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"Redis",
+"Kafka",
+"Elasticsearch",
+"Docker",
+"Kubernetes",
+"REST APIs",
+"Microservices",
+"Event-driven",
+"CI/CD"
+],
+"rank": 2
+},
+{
+"dir": "top",
+"name": "003 Shayan Shaikh CV - Wise Senior Software Engineer Fincrime Reporting",
+"title": "Senior Software Engineer - Fincrime Reporting",
+"co": "Wise",
+"m": [
+"TypeScript",
+"React",
+"SQL",
+"Kafka",
+"Docker",
+"Kubernetes",
+"AWS",
+"Next.js"
+],
+"rank": 3
+},
+{
+"dir": "top",
+"name": "004 Shayan Shaikh CV - Trading 212 Senior Backend Engineer",
+"title": "Senior Backend Engineer",
+"co": "Trading 212",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"PostgreSQL",
+"Redis",
+"Kafka",
+"Elasticsearch",
+"Docker",
+"Kubernetes",
+"AWS",
+"Microservices"
+],
+"rank": 4
+},
+{
+"dir": "top",
+"name": "005 Shayan Shaikh CV - Maze Senior Full Stack Product Engineer",
+"title": "Senior Full Stack Product Engineer (TypeScript)",
+"co": "Maze",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Kubernetes",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Next.js"
+],
+"rank": 5
+},
+{
+"dir": "top",
+"name": "006 Shayan Shaikh CV - Ashby Staff Platform Engineer",
+"title": "Staff Platform Engineer - EU",
+"co": "Ashby",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"Kubernetes",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Event-driven",
+"CI/CD"
+],
+"rank": 6
+},
+{
+"dir": "top",
+"name": "007 Shayan Shaikh CV - Kevel Senior Fullstack Engineer",
+"title": "Senior Fullstack Engineer",
+"co": "Kevel",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"Docker",
+"Kubernetes",
+"AWS",
+"REST APIs",
+"CI/CD"
+],
+"rank": 7
+},
+{
+"dir": "top",
+"name": "008 Shayan Shaikh CV - Treatwell Senior Full Stack Engineer",
+"title": "Senior Full Stack Engineer (React)",
+"co": "Treatwell",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Kubernetes",
+"AWS",
+"Event-driven",
+"CI/CD"
+],
+"rank": 8
+},
+{
+"dir": "top",
+"name": "009 Shayan Shaikh CV - 3Y Health Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "3Y Health",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Next.js"
+],
+"rank": 9
+},
+{
+"dir": "top",
+"name": "010 Shayan Shaikh CV - Collectivus Holdings Sr Fullstack Javascript Developer",
+"title": "Sr Fullstack Javascript Developer",
+"co": "Collectivus Holdings",
+"m": [
+"TypeScript",
+"Node.js",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Docker",
+"AWS",
+"REST APIs",
+"Event-driven",
+"Next.js",
+"CI/CD"
+],
+"rank": 10
+},
+{
+"dir": "top",
+"name": "011 Shayan Shaikh CV - Playson Senior Backend Engineer",
+"title": "Senior Backend Engineer (Boosters)",
+"co": "Playson",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"PostgreSQL",
+"Kafka",
+"Kubernetes",
+"AWS",
+"Microservices",
+"MongoDB"
+],
+"rank": 11
+},
+{
+"dir": "top",
+"name": "012 Shayan Shaikh CV - Wise Senior Full Stack Developer",
+"title": "Senior Full Stack Developer",
+"co": "Wise",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"CI/CD"
+],
+"rank": 12
+},
+{
+"dir": "top",
+"name": "013 Shayan Shaikh CV - Wise Software Engineer Fincrime Reporting",
+"title": "Software Engineer - Fincrime Reporting",
+"co": "Wise",
+"m": [
+"TypeScript",
+"React",
+"SQL",
+"Kafka",
+"Docker",
+"Kubernetes",
+"AWS",
+"Next.js"
+],
+"rank": 13
+},
+{
+"dir": "top",
+"name": "014 Shayan Shaikh CV - Glia Senior Software Engineer Sudo",
+"title": "Senior Software Engineer, Sudo",
+"co": "Glia",
+"m": [
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Kafka",
+"Docker",
+"AWS",
+"Event-driven",
+"CI/CD"
+],
+"rank": 14
+},
+{
+"dir": "top",
+"name": "015 Shayan Shaikh CV - Wise Engineering Lead Fincrime",
+"title": "Engineering Lead - Fincrime",
+"co": "Wise",
+"m": [
+"TypeScript",
+"React",
+"Kubernetes",
+"AWS",
+"Microservices"
+],
+"rank": 15
+},
+{
+"dir": "top",
+"name": "016 Shayan Shaikh CV - Imaginary Cloud Senior Fullstack Developer",
+"title": "Senior Fullstack Developer (React.js, Angular.js, Node.js)",
+"co": "Imaginary Cloud",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Redis",
+"Docker",
+"MongoDB"
+],
+"rank": 16
+},
+{
+"dir": "top",
+"name": "017 Shayan Shaikh CV - Ciklum Senior Full Stack Engineer",
+"title": "Senior Full Stack Engineer",
+"co": "Ciklum",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"AWS",
+"REST APIs",
+"Microservices",
+"Event-driven",
+"CI/CD"
+],
+"rank": 17
+},
+{
+"dir": "top",
+"name": "018 Shayan Shaikh CV - Oscar Faye Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Oscar Faye",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Docker",
+"AWS",
+"Event-driven"
+],
+"rank": 18
+},
+{
+"dir": "top",
+"name": "019 Shayan Shaikh CV - Triptease Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Triptease",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"Kubernetes",
+"REST APIs",
+"MongoDB",
+"CI/CD"
+],
+"rank": 19
+},
+{
+"dir": "top",
+"name": "020 Shayan Shaikh CV - Wise Senior Fullstack Engineer Customer Risk Assessment",
+"title": "Senior Fullstack Engineer - Customer Risk Assessment",
+"co": "Wise",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"Microservices"
+],
+"rank": 20
+},
+{
+"dir": "top",
+"name": "021 Shayan Shaikh CV - Ashby Senior Software Engineer Product Engineering",
+"title": "Senior Software Engineer, Product Engineering - EU",
+"co": "Ashby",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"GraphQL",
+"REST APIs",
+"CI/CD"
+],
+"rank": 21
+},
+{
+"dir": "top",
+"name": "022 Shayan Shaikh CV - Kuehne Nagel Senior Software Developer",
+"title": "Senior Software Developer",
+"co": "Kuehne+Nagel",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Kafka",
+"Docker",
+"AWS",
+"REST APIs",
+"Microservices",
+"CI/CD"
+],
+"rank": 22
+},
+{
+"dir": "top",
+"name": "023 Shayan Shaikh CV - Parim Workforce Software Senior Full-Stack Engineer",
+"title": "Senior Full-Stack Engineer (Front-End Heavy)",
+"co": "Parim Workforce Software",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Redis",
+"GraphQL",
+"REST APIs",
+"Next.js",
+"CI/CD"
+],
+"rank": 23
+},
+{
+"dir": "top",
+"name": "024 Shayan Shaikh CV - Deel Senior Full Stack Engineer",
+"title": "Senior Full Stack Engineer - EMEA",
+"co": "Deel",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Docker",
+"Kubernetes",
+"REST APIs",
+"Microservices",
+"Next.js"
+],
+"rank": 24
+},
+{
+"dir": "top",
+"name": "025 Shayan Shaikh CV - Glia Software Engineer Quantum",
+"title": "Software Engineer (Mid-level), Quantum",
+"co": "Glia",
+"m": [
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Kafka",
+"Docker",
+"AWS",
+"Event-driven",
+"CI/CD"
+],
+"rank": 25
+},
+{
+"dir": "top",
+"name": "026 Shayan Shaikh CV - PLACED Senior Fullstack Engineer",
+"title": "Senior Fullstack Engineer (m/w/d)",
+"co": "PLACED",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"Docker",
+"AWS",
+"REST APIs",
+"Next.js",
+"CI/CD"
+],
+"rank": 26
+},
+{
+"dir": "top",
+"name": "027 Shayan Shaikh CV - Scoro Senior Back-End Software Engineer",
+"title": "Senior Back-End Software Engineer",
+"co": "Scoro",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Redis",
+"Elasticsearch",
+"GraphQL",
+"Vue.js",
+"CI/CD",
+"PHP"
+],
+"rank": 27
+},
+{
+"dir": "top",
+"name": "028 Shayan Shaikh CV - Bolt Staff Software Engineer Fintech",
+"title": "Staff Software Engineer, Fintech",
+"co": "Bolt",
+"m": [
+"TypeScript",
+"Node.js",
+"React"
+],
+"rank": 28
+},
+{
+"dir": "top",
+"name": "029 Shayan Shaikh CV - 3Y Health Founding Engineer",
+"title": "Founding Engineer",
+"co": "3Y Health",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Next.js"
+],
+"rank": 29
+},
+{
+"dir": "top",
+"name": "030 Shayan Shaikh CV - 3Y Health Full Stack Engineer",
+"title": "Full Stack Engineer",
+"co": "3Y Health",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Next.js"
+],
+"rank": 30
+},
+{
+"dir": "top",
+"name": "031 Shayan Shaikh CV - 3Y Health AI Product Engineer",
+"title": "AI Product Engineer",
+"co": "3Y Health",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Next.js"
+],
+"rank": 31
+},
+{
+"dir": "top",
+"name": "032 Shayan Shaikh CV - 5Blue Software Senior Full Stack Engineer",
+"title": "Senior Full Stack Engineer",
+"co": "5Blue Software",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"Docker",
+"REST APIs",
+"MongoDB"
+],
+"rank": 32
+},
+{
+"dir": "top",
+"name": "033 Shayan Shaikh CV - Bolt Senior Backend Engineer",
+"title": "Senior Backend Engineer",
+"co": "Bolt",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"AWS",
+"Microservices"
+],
+"rank": 33
+},
+{
+"dir": "top",
+"name": "034 Shayan Shaikh CV - Sustaind Senior Product Engineer",
+"title": "Senior Product Engineer",
+"co": "Sustaind",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"Kubernetes",
+"AWS"
+],
+"rank": 34
+},
+{
+"dir": "top",
+"name": "035 Shayan Shaikh CV - Restream Software Engineer Frontend Studio Team",
+"title": "Software Engineer - Frontend - Studio Team",
+"co": "Restream",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"Docker",
+"Kubernetes",
+"AWS",
+"REST APIs"
+],
+"rank": 35
+},
+{
+"dir": "top",
+"name": "036 Shayan Shaikh CV - Ashby Staff Software Engineer Product Engineering",
+"title": "Staff Software Engineer, Product Engineering - EU",
+"co": "Ashby",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"GraphQL",
+"REST APIs",
+"CI/CD"
+],
+"rank": 36
+},
+{
+"dir": "top",
+"name": "037 Shayan Shaikh CV - Kake Senior Full Stack Engineer Remote",
+"title": "Senior Full Stack Engineer (Node/React) - Remote",
+"co": "Kake",
+"m": [
+"Node.js",
+"React",
+"SQL",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Event-driven",
+"MongoDB",
+"CI/CD"
+],
+"rank": 37
+},
+{
+"dir": "top",
+"name": "038 Shayan Shaikh CV - Wise Fullstack Engineer",
+"title": "Fullstack Engineer",
+"co": "Wise",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"CI/CD"
+],
+"rank": 38
+},
+{
+"dir": "top",
+"name": "039 Shayan Shaikh CV - Spetsy Marketing Full Stack Engineer",
+"title": "Full Stack Engineer",
+"co": "Spetsy Marketing",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"Docker",
+"Kubernetes",
+"REST APIs",
+"Next.js",
+"PHP"
+],
+"rank": 39
+},
+{
+"dir": "top",
+"name": "040 Shayan Shaikh CV - Wise Sr Software Engineer Screening Engine",
+"title": "Sr Software Engineer - Screening Engine",
+"co": "Wise",
+"m": [
+"SQL",
+"PostgreSQL",
+"Kafka",
+"REST APIs",
+"Microservices"
+],
+"rank": 40
+},
+{
+"dir": "top",
+"name": "041 Shayan Shaikh CV - Lively Inc Sr. Software Engineer Portugal",
+"title": "Sr. Software Engineer (Backend) - Portugal",
+"co": "Lively, Inc.",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL"
+],
+"rank": 41
+},
+{
+"dir": "top",
+"name": "042 Shayan Shaikh CV - Neutreeno Senior Full Stack Software Engineer",
+"title": "Senior Full Stack Software Engineer",
+"co": "Neutreeno",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"AWS",
+"GraphQL",
+"CI/CD"
+],
+"rank": 42
+},
+{
+"dir": "top",
+"name": "043 Shayan Shaikh CV - Upvest Senior Fullstack Engineer",
+"title": "Senior Fullstack Engineer (f/m/d)",
+"co": "Upvest",
+"m": [
+"TypeScript",
+"React",
+"SQL",
+"Docker",
+"Event-driven",
+"CI/CD"
+],
+"rank": 43
+},
+{
+"dir": "top",
+"name": "044 Shayan Shaikh CV - n8n Senior Product Engineer",
+"title": "Senior Product Engineer (TS/NodeJS/Vue)",
+"co": "n8n",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"Vue.js",
+"CI/CD"
+],
+"rank": 44
+},
+{
+"dir": "top",
+"name": "045 Shayan Shaikh CV - Sony Music Entertainment Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Sony Music Entertainment",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Kafka",
+"Elasticsearch",
+"AWS",
+"REST APIs"
+],
+"rank": 45
+},
+{
+"dir": "top",
+"name": "046 Shayan Shaikh CV - Monese Backend Engineer",
+"title": "Backend Engineer",
+"co": "Monese",
+"m": [
+"SQL",
+"PostgreSQL",
+"Redis",
+"Kafka",
+"Docker",
+"Kubernetes",
+"AWS",
+"REST APIs",
+"Microservices"
+],
+"rank": 46
+},
+{
+"dir": "top",
+"name": "047 Shayan Shaikh CV - Parloa Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Parloa",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"Kafka",
+"Kubernetes",
+"AWS",
+"Microservices",
+"Event-driven",
+"MongoDB"
+],
+"rank": 47
+},
+{
+"dir": "top",
+"name": "048 Shayan Shaikh CV - Wise Senior Software Engineer Rules Platform",
+"title": "Senior Software Engineer - Rules Platform",
+"co": "Wise",
+"m": [
+"SQL",
+"Kafka"
+],
+"rank": 48
+},
+{
+"dir": "top",
+"name": "049 Shayan Shaikh CV - Wise Senior Software Engineer Send High Volume",
+"title": "Senior Software Engineer - Send High Volume",
+"co": "Wise",
+"m": [
+"SQL",
+"Kafka"
+],
+"rank": 49
+},
+{
+"dir": "top",
+"name": "050 Shayan Shaikh CV - Upvest Senior Software Engineer",
+"title": "Senior Software Engineer (f/m/d)",
+"co": "Upvest",
+"m": [
+"SQL",
+"PostgreSQL",
+"Kafka",
+"Docker",
+"Kubernetes",
+"Microservices",
+"Event-driven"
+],
+"rank": 50
+},
+{
+"dir": "top",
+"name": "051 Shayan Shaikh CV - Luminor Group Senior Engineer",
+"title": "Senior Engineer (Data Platform)",
+"co": "Luminor Group",
+"m": [
+"SQL",
+"Kafka",
+"Docker",
+"Kubernetes",
+"AWS",
+"Event-driven"
+],
+"rank": 51
+},
+{
+"dir": "top",
+"name": "052 Shayan Shaikh CV - Scoro Back-End Software Engineer",
+"title": "Back-End Software Engineer",
+"co": "Scoro",
+"m": [
+"TypeScript",
+"React",
+"JavaScript",
+"SQL",
+"Redis",
+"Elasticsearch",
+"GraphQL",
+"Vue.js",
+"CI/CD",
+"PHP"
+],
+"rank": 52
+},
+{
+"dir": "top",
+"name": "053 Shayan Shaikh CV - SISU GROUP Software Engineer",
+"title": "Software Engineer",
+"co": "SISU GROUP",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL"
+],
+"rank": 53
+},
+{
+"dir": "top",
+"name": "054 Shayan Shaikh CV - Checkout.com Senior Engineer I Payments Engineering",
+"title": "Senior Engineer I, Payments Engineering",
+"co": "Checkout.com",
+"m": [
+"Microservices"
+],
+"rank": 54
+},
+{
+"dir": "top",
+"name": "055 Shayan Shaikh CV - Chainlink Labs Senior Software Engineer CCIP",
+"title": "Senior Software Engineer CCIP",
+"co": "Chainlink Labs",
+"m": [
+"TypeScript",
+"Docker"
+],
+"rank": 55
+},
+{
+"dir": "top",
+"name": "056 Shayan Shaikh CV - Netflix Full Stack Software Engineer Avatar Engineering 24",
+"title": "Full Stack Software Engineer (4/5), Avatar Engineering - 24-month fixed term",
+"co": "Netflix",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Kafka"
+],
+"rank": 56
+},
+{
+"dir": "top",
+"name": "057 Shayan Shaikh CV - GoodLeap Senior Software Engineer Payments",
+"title": "Senior Software Engineer, Payments",
+"co": "GoodLeap",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"AWS",
+"REST APIs",
+"Microservices"
+],
+"rank": 57
+},
+{
+"dir": "top",
+"name": "058 Shayan Shaikh CV - Heritage Holdings Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Heritage Holdings",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"GraphQL"
+],
+"rank": 58
+},
+{
+"dir": "top",
+"name": "059 Shayan Shaikh CV - SteadyIQ Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "SteadyIQ",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"Kafka",
+"Elasticsearch",
+"Docker",
+"Kubernetes",
+"AWS",
+"Microservices",
+"Next.js",
+"MongoDB",
+"CI/CD"
+],
+"rank": 59
+},
+{
+"dir": "top",
+"name": "060 Shayan Shaikh CV - MaxIT Consulting Senior Payments Engineer Ledger and Backend Systems",
+"title": "Senior Payments Engineer - Ledger & Backend Systems (Fintech)",
+"co": "MaxIT Consulting",
+"m": [
+"SQL",
+"Event-driven"
+],
+"rank": 60
+},
+{
+"dir": "top",
+"name": "061 Shayan Shaikh CV - Taktile Senior Full-Stack Engineer Core Engine",
+"title": "Senior Full-Stack Engineer - Core Engine",
+"co": "Taktile",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"AWS",
+"REST APIs",
+"CI/CD"
+],
+"rank": 61
+},
+{
+"dir": "top",
+"name": "062 Shayan Shaikh CV - ai.esra Senior Full-Stack Developer",
+"title": "Senior Full-Stack Developer (Rif. 2025-116)",
+"co": "ai.esra",
+"m": [
+"Node.js",
+"React",
+"JavaScript",
+"Docker",
+"CI/CD"
+],
+"rank": 62
+},
+{
+"dir": "top",
+"name": "063 Shayan Shaikh CV - Apostra Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Apostra",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Redis",
+"AWS",
+"REST APIs",
+"Event-driven"
+],
+"rank": 63
+},
+{
+"dir": "top",
+"name": "064 Shayan Shaikh CV - OnePay Software Engineer Banking",
+"title": "Software Engineer, Banking",
+"co": "OnePay",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"Kubernetes",
+"AWS",
+"Microservices"
+],
+"rank": 64
+},
+{
+"dir": "top",
+"name": "065 Shayan Shaikh CV - NerdWallet Senior Software Engineer Consumer Facing Web Produ",
+"title": "Senior Software Engineer, Consumer Facing Web Products",
+"co": "NerdWallet",
+"m": [
+"TypeScript",
+"React",
+"SQL",
+"AWS",
+"GraphQL",
+"REST APIs",
+"Next.js",
+"CI/CD"
+],
+"rank": 65
+},
+{
+"dir": "top",
+"name": "066 Shayan Shaikh CV - Canonical Senior Software Engineer Digital Workplace",
+"title": "Senior Software Engineer - Digital Workplace",
+"co": "Canonical",
+"m": [
+"TypeScript",
+"React",
+"SQL",
+"PostgreSQL",
+"Kubernetes"
+],
+"rank": 66
+},
+{
+"dir": "top",
+"name": "067 Shayan Shaikh CV - Smartly Senior Full Stack Engineer",
+"title": "Senior Full Stack Engineer (Reach)",
+"co": "Smartly",
+"m": [
+"TypeScript",
+"Node.js",
+"React"
+],
+"rank": 67
+},
+{
+"dir": "top",
+"name": "068 Shayan Shaikh CV - Modulos Senior AI Product Engineer",
+"title": "Senior AI Product Engineer (Backend/Fullstack)",
+"co": "Modulos",
+"m": [
+"TypeScript",
+"SQL",
+"PostgreSQL",
+"Docker",
+"Kubernetes",
+"Microservices",
+"Vue.js",
+"CI/CD"
+],
+"rank": 68
+},
+{
+"dir": "top",
+"name": "069 Shayan Shaikh CV - Cornerstone Global Partners Senior Back-End Engineer",
+"title": "Senior Back-End Engineer (Europe, Middle East)",
+"co": "Cornerstone Global Partners",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"PostgreSQL",
+"Elasticsearch",
+"AWS",
+"GraphQL",
+"Event-driven"
+],
+"rank": 69
+},
+{
+"dir": "top",
+"name": "070 Shayan Shaikh CV - Reaktor Lead Developer",
+"title": "Lead Developer",
+"co": "Reaktor",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"CI/CD"
+],
+"rank": 70
+},
+{
+"dir": "top",
+"name": "071 Shayan Shaikh CV - Wise Senior Product Engineer Rules Platform",
+"title": "Senior Product Engineer - Rules Platform",
+"co": "Wise",
+"m": [
+"SQL",
+"Kafka"
+],
+"rank": 71
+},
+{
+"dir": "top",
+"name": "072 Shayan Shaikh CV - Oddball Senior Full Stack Engineer",
+"title": "Senior Full Stack Engineer",
+"co": "Oddball",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"AWS",
+"MongoDB",
+"CI/CD"
+],
+"rank": 72
+},
+{
+"dir": "top",
+"name": "073 Shayan Shaikh CV - Remobi Senior Web Application Architect",
+"title": "Senior Web Application Architect",
+"co": "Remobi",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"AWS",
+"REST APIs",
+"Next.js",
+"CI/CD"
+],
+"rank": 73
+},
+{
+"dir": "top",
+"name": "074 Shayan Shaikh CV - G2i Senior FullStack Developer",
+"title": "Senior FullStack Developer (Moonberg)",
+"co": "G2i",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript"
+],
+"rank": 74
+},
+{
+"dir": "top",
+"name": "075 Shayan Shaikh CV - n8n Staff Platform Engineer Agentic Engineering",
+"title": "Staff Platform Engineer, Agentic Engineering",
+"co": "n8n",
+"m": [
+"TypeScript",
+"Node.js",
+"JavaScript"
+],
+"rank": 75
+},
+{
+"dir": "top",
+"name": "076 Shayan Shaikh CV - Wise Senior Software Engineer Payment Processing Platfo",
+"title": "Senior Software Engineer - Payment Processing Platform",
+"co": "Wise",
+"m": [
+"SQL",
+"Microservices"
+],
+"rank": 76
+},
+{
+"dir": "top",
+"name": "077 Shayan Shaikh CV - Matchtech Senior Fullstack Engineer",
+"title": "Senior Fullstack Engineer",
+"co": "Matchtech",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Kafka",
+"AWS",
+"Event-driven",
+"Next.js",
+"CI/CD"
+],
+"rank": 77
+},
+{
+"dir": "top",
+"name": "078 Shayan Shaikh CV - Wise Senior Software Developer Fraud Risk",
+"title": "Senior Software Developer - Fraud Risk",
+"co": "Wise",
+"m": [
+"Kafka",
+"Event-driven"
+],
+"rank": 78
+},
+{
+"dir": "top",
+"name": "079 Shayan Shaikh CV - Microsoft Senior Software Engineer Data Platform",
+"title": "Senior Software Engineer - Data Platform",
+"co": "Microsoft",
+"m": [
+"Node.js",
+"JavaScript",
+"SQL",
+"REST APIs"
+],
+"rank": 79
+},
+{
+"dir": "top",
+"name": "080 Shayan Shaikh CV - Day One Partners Senior Backend Engineer Payments",
+"title": "Senior Backend Engineer, Payments",
+"co": "Day One Partners",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"PostgreSQL",
+"MongoDB",
+"CI/CD"
+],
+"rank": 80
+},
+{
+"dir": "top",
+"name": "081 Shayan Shaikh CV - Lively Inc Sr. Software Engineer Front-End",
+"title": "Sr. Software Engineer - Front-End (PST/MST only)",
+"co": "Lively, Inc.",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"PostgreSQL",
+"AWS"
+],
+"rank": 81
+},
+{
+"dir": "top",
+"name": "082 Shayan Shaikh CV - MeeBoss Senior Full Stack Engineer at Willow Pays",
+"title": "Senior Full Stack Engineer at Willow Pays",
+"co": "MeeBoss",
+"m": [
+"TypeScript",
+"Node.js",
+"React"
+],
+"rank": 82
+},
+{
+"dir": "top",
+"name": "083 Shayan Shaikh CV - Canonical Senior Software Engineer MAAS",
+"title": "Senior Software Engineer - MAAS",
+"co": "Canonical",
+"m": [
+"TypeScript",
+"React",
+"Docker",
+"CI/CD"
+],
+"rank": 83
+},
+{
+"dir": "top",
+"name": "084 Shayan Shaikh CV - Wise Senior Backend Engineer Contacts",
+"title": "Senior Backend Engineer - Contacts",
+"co": "Wise",
+"m": [
+"SQL",
+"REST APIs"
+],
+"rank": 84
+},
+{
+"dir": "top",
+"name": "085 Shayan Shaikh CV - Veriff Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Veriff",
+"m": [
+"React",
+"SQL",
+"REST APIs",
+"Event-driven",
+"CI/CD"
+],
+"rank": 85
+},
+{
+"dir": "top",
+"name": "086 Shayan Shaikh CV - Brick Senior Staff Backend Engineer",
+"title": "Senior/Staff Backend Engineer",
+"co": "Brick",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"PostgreSQL",
+"AWS",
+"Event-driven"
+],
+"rank": 86
+},
+{
+"dir": "top",
+"name": "087 Shayan Shaikh CV - Abacus Insights Senior Full Stack Software Engineer",
+"title": "Senior Full Stack Software Engineer",
+"co": "Abacus Insights",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"Docker",
+"Kubernetes",
+"AWS",
+"REST APIs",
+"CI/CD"
+],
+"rank": 87
+},
+{
+"dir": "top",
+"name": "088 Shayan Shaikh CV - Flosum Senior Node.js Developer",
+"title": "Senior Node.js Developer (UK)",
+"co": "Flosum",
+"m": [
+"TypeScript",
+"Node.js",
+"SQL",
+"Docker",
+"AWS",
+"REST APIs",
+"Event-driven",
+"Vue.js",
+"CI/CD"
+],
+"rank": 88
+},
+{
+"dir": "top",
+"name": "089 Shayan Shaikh CV - Landlord Tools AI Senior Software Engineer Stealth Startup",
+"title": "Senior Software Engineer - Stealth Startup (Founding)",
+"co": "Landlord Tools AI",
+"m": [
+"TypeScript",
+"JavaScript",
+"React",
+"SQL",
+"AWS",
+"REST APIs"
+],
+"rank": 89
+},
+{
+"dir": "top",
+"name": "090 Shayan Shaikh CV - WebBank Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "WebBank",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"AWS"
+],
+"rank": 90
+},
+{
+"dir": "top",
+"name": "091 Shayan Shaikh CV - ClickHouse Senior Full Stack Engineer ClickStack",
+"title": "Senior Full Stack Engineer - ClickStack",
+"co": "ClickHouse",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"JavaScript",
+"SQL",
+"Docker",
+"Kubernetes",
+"Next.js",
+"PHP"
+],
+"rank": 91
+},
+{
+"dir": "top",
+"name": "092 Shayan Shaikh CV - Spectrum IT Recruitment Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Spectrum IT Recruitment",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"AWS",
+"CI/CD"
+],
+"rank": 92
+},
+{
+"dir": "top",
+"name": "093 Shayan Shaikh CV - Aveni Senior AI Software Engineer",
+"title": "Senior AI Software Engineer",
+"co": "Aveni",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"AWS",
+"Microservices",
+"Event-driven",
+"CI/CD"
+],
+"rank": 93
+},
+{
+"dir": "top",
+"name": "094 Shayan Shaikh CV - Wolt FullStack Engineer",
+"title": "FullStack Engineer",
+"co": "Wolt",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"MongoDB"
+],
+"rank": 94
+},
+{
+"dir": "top",
+"name": "095 Shayan Shaikh CV - Dawn Security AI Senior Full Stack Engineer",
+"title": "Senior Full Stack Engineer",
+"co": "Dawn Security AI",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"SQL",
+"PostgreSQL",
+"Kafka",
+"REST APIs",
+"Event-driven"
+],
+"rank": 95
+},
+{
+"dir": "top",
+"name": "096 Shayan Shaikh CV - Pebl Senior Software Engineer Payments",
+"title": "Senior Software Engineer, Payments",
+"co": "Pebl",
+"m": [
+"TypeScript",
+"React",
+"SQL",
+"PostgreSQL",
+"Kubernetes",
+"AWS"
+],
+"rank": 96
+},
+{
+"dir": "top",
+"name": "097 Shayan Shaikh CV - Wise Senior Software Engineer Cloud Platform",
+"title": "Senior Software Engineer - Cloud Platform",
+"co": "Wise",
+"m": [
+"Kubernetes",
+"AWS",
+"Microservices"
+],
+"rank": 97
+},
+{
+"dir": "top",
+"name": "098 Shayan Shaikh CV - Nordnet Bank AB Software Engineer",
+"title": "Software Engineer",
+"co": "Nordnet Bank AB",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"CI/CD"
+],
+"rank": 98
+},
+{
+"dir": "top",
+"name": "099 Shayan Shaikh CV - Aveni Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Aveni",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"AWS",
+"Microservices",
+"Event-driven"
+],
+"rank": 99
+},
+{
+"dir": "top",
+"name": "100 Shayan Shaikh CV - Twinkl Ltd Senior Software Engineer",
+"title": "Senior Software Engineer",
+"co": "Twinkl Ltd.",
+"m": [
+"TypeScript",
+"Node.js",
+"React",
+"AWS",
+"Microservices",
+"Next.js",
+"CI/CD"
+],
+"rank": 100
+}
+]

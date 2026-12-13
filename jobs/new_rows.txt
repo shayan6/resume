@@ -1,0 +1,28 @@
+4466211169|Senior Fullstack Engineer (f/m/d)|Upvest|Tallinn|2026-11-21|66|FS|TypeScript,React,SQL,Docker,Event-driven,CI/CD|fintech|Java,Kotlin,Go||Remote EU|4
+4493892700|Senior Product Engineer (TS/NodeJS/Vue)|n8n|Estonia|2026-11-27|66|BE|TypeScript,Node.js,React,JavaScript,Vue.js,CI/CD||Datadog/Grafana||Remote EU|0
+4445744636|Senior Software Engineer|Sony Music Entertainment|Tallinn|2026-11-10|64|FS|TypeScript,React,JavaScript,SQL,Kafka,Elasticsearch,AWS,REST APIs|payments|Python (primary)|Check: 18+ years mentioned|On-site/unspecified|18
+4490353476|Backend Engineer|Monese|Tallinn|2026-11-12|64|PAY|SQL,PostgreSQL,Redis,Kafka,Docker,Kubernetes,AWS,REST APIs,Microservices|payments,fintech|Java,TDD||Remote EU|5
+4356407405|Senior Software Engineer (f/m/d)|Upvest|Tallinn|2026-11-13|62|FS|SQL,PostgreSQL,Kafka,Docker,Kubernetes,Microservices,Event-driven|fintech|Go||Remote EU|4
+4473747328|Back-End Software Engineer|Scoro|Tallinn|2026-11-26|62|BE|TypeScript,React,JavaScript,SQL,Redis,Elasticsearch,GraphQL,Vue.js,CI/CD,PHP||Go,Angular,TDD||Remote|3
+4318916620|Software Engineer|SISU GROUP|Tallinn|2026-11-27|62|FS|TypeScript,Node.js,React,SQL,PostgreSQL|iGaming|GCP,Terraform||Remote|0
+4485851364|Senior Engineer I, Payments Engineering|Checkout.com|Tallinn|2026-11-27|62|PAY|Microservices|payments,fintech,transactions,fraud/risk|||Hybrid|0
+4483442560|Senior Engineer (Data Platform)|Luminor Group|Tallinn|2026-11-20|62|BE|SQL,Kafka,Docker,Kubernetes,AWS,Event-driven|fintech|Go,GCP,Azure||Hybrid|0
+4490879971|Full Stack Software Engineer (4/5), Avatar Engineering - 24-month fixed term|Netflix|Tartu, Estonia|2026-11-18|61|FS|TypeScript,Node.js,React,SQL,PostgreSQL,Kafka||Java||On-site/unspecified|0
+4489470348|Senior Software Engineer - Digital Workplace|Canonical|Tallinn|2026-12-01|59|FS|TypeScript,React,SQL,PostgreSQL,Kubernetes||Go||Remote EU|0
+4494201225|Staff Platform Engineer, Agentic Engineering|n8n|Estonia|2026-12-02|57|LEAD|TypeScript,Node.js,JavaScript|fraud/risk|||Remote EU|0
+4494656309|Senior Software Engineer - Data Platform|Microsoft|Estonia|2026-11-25|56|BE|Node.js,JavaScript,SQL,REST APIs||Java,C#/.NET,Azure||On-site/unspecified|0
+4489641473|Senior Software Engineer - MAAS|Canonical|Tallinn|2026-12-02|55|FS|TypeScript,React,Docker,CI/CD||Go||Remote EU|0
+4480047704|Senior Software Engineer|Veriff|Tallinn|2026-11-12|54|FS|React,SQL,REST APIs,Event-driven,CI/CD||Go||On-site/unspecified|5
+4496290448|FullStack Engineer|Wolt|Tallinn|2026-12-01|53|FS|TypeScript,Node.js,React,MongoDB||Python (primary),Jest/Cypress/Playwright||On-site/unspecified|4
+4489605017|Senior Software Engineer|iOENT|Tallinn|2026-11-10|50|FS|TypeScript,Microservices,Event-driven||Elixir||On-site/unspecified|5
+4463386296|Senior Backend Engineer (f/m/d)|Moss|Tallinn|2026-11-28|50|BE|REST APIs,Microservices,Event-driven|fintech|Java||On-site/unspecified|0
+4497690399|Software Engineer|Relax Gaming Ltd|Tallinn|2026-12-02|48|FS|TypeScript,JavaScript,Event-driven|iGaming|||On-site/unspecified|3
+4489750041|Lead Solutions Engineer|Veriff|Tallinn|2026-11-16|46|LEAD|REST APIs|fintech,fraud/risk|Go||On-site/unspecified|0
+4497266124|Software Engineer (Back-end/Full-stack)|HireRight|Tallinn|2026-12-02|45|BE|SQL,AWS,CI/CD|fraud/risk|Java,GCP,Azure||On-site/unspecified|0
+4493665083|Software Engineer 2 - Native Media Platform|Microsoft|Estonia|2026-11-23|43|BE|Node.js,JavaScript||Java,C#/.NET,Rust||On-site/unspecified|0
+4440839109|Senior Backend Engineer (Boosters)|Playson|Remote (EU)|2026-11-26|76|BE|TypeScript,Node.js,SQL,PostgreSQL,Kafka,Kubernetes,AWS,Microservices,MongoDB|iGaming|Java,Go,C#/.NET,GCP,Azure,gRPC,DynamoDB,RabbitMQ||Remote EU|0
+4483461871|Senior Full Stack Engineer (Node/React) - Remote|Kake|Remote (global contract, 6-7h US Pacific overlap)|2026-11-27|67|FS|Node.js,React,SQL,AWS,GraphQL,REST APIs,Event-driven,MongoDB,CI/CD|payments|GCP,Azure|Contract; daily US Pacific overlap|Remote EU|0
+4471965811|Senior Back-End Engineer (Europe, Middle East)|Cornerstone Global Partners|Remote (Europe or Middle East)|2026-11-19|58|BE|TypeScript,Node.js,SQL,PostgreSQL,Elasticsearch,AWS,GraphQL,Event-driven||Java,Go,C#/.NET,Python (primary),Terraform|Check: 14+ years mentioned|Remote EU|14
+4481806679|Senior FullStack Developer (Moonberg)|G2i|Remote - International|2026-11-28|57|FS|TypeScript,Node.js,React,JavaScript|wallets,trading/crypto||10+ yrs asked|Remote EU|10
+4494685982|Senior Backend Engineer - Product (Remote)|Finom|Remote or hybrid across Europe|2026-11-26|51|PAY|TypeScript,React,SQL,PostgreSQL,Redis,Kafka,Kubernetes|payments,fintech|Java,Kotlin,Go,C#/.NET,GCP,Jest/Cypress/Playwright,RabbitMQ|Main stack: C#/.NET|Remote EU|0
+4484379026|Senior/Staff Software Engineer, Ledger, Remote (Europe)|edenity.|Remote (EU time zones, Istanbul visits)|2026-11-30|41|PAY|React,SQL,PostgreSQL|payments,fintech,reconciliation,ledger,trading/crypto|Java,Go|Main stack: Go|Remote EU|5

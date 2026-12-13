@@ -1,0 +1,98 @@
+4472955260|Senior Software Engineer - Conversational AI|Glia|Tallinn|2026-11-06|90|FS|TypeScript,Node.js,React,JavaScript,SQL,PostgreSQL,Kafka,Docker,Kubernetes,AWS,CI/CD|fintech,fraud/risk|Python (primary),Ruby,Elixir,Terraform,Datadog/Grafana,DynamoDB||Remote EU|0
+4429320494|Senior Software Engineer - Fincrime Reporting|Wise|Tallinn|2026-11-17|83|PAY|TypeScript,React,SQL,Kafka,Docker,Kubernetes,AWS,Next.js|payments,transactions,fraud/risk|Java,Go,C#/.NET,Python (primary)||On-site/unspecified|5
+4403606801|Staff Platform Engineer - EU|Ashby|Estonia|2026-11-23|79|LEAD|TypeScript,Node.js,React,SQL,PostgreSQL,Redis,Kubernetes,AWS,GraphQL,REST APIs,Event-driven,CI/CD|fraud/risk|Ruby,Datadog/Grafana||Remote EU|4
+4488401898|Senior Software Engineer|Parloa|Berlin, Germany|2026-11-28|78|FS|TypeScript,Node.js,React,Kafka,Kubernetes,AWS,Microservices,Event-driven,MongoDB|transactions,fraud/risk|Go,GCP,Azure||On-site/unspecified|7
+4495215368|Senior Software Engineer|3Y Health|Estonia|2026-11-25|77|FS|TypeScript,Node.js,React,SQL,PostgreSQL,AWS,GraphQL,REST APIs,Next.js|payments|Kotlin,Python (primary),Terraform,gRPC,Datadog/Grafana||On-site/unspecified|5
+4487902053|Software Engineer - Fincrime Reporting|Wise|Tallinn|2026-11-30|75|PAY|TypeScript,React,SQL,Kafka,Docker,Kubernetes,AWS,Next.js|payments,transactions,fraud/risk|Java,Go,C#/.NET,Python (primary)||On-site/unspecified|5
+4460495365|Senior Full Stack Developer|Wise|Tallinn|2026-11-27|75|PAY|TypeScript,React,JavaScript,SQL,CI/CD|payments,transactions,fraud/risk|Java,TDD||On-site/unspecified|0
+4485001615|Senior Software Engineer, Sudo|Glia|Tallinn|2026-11-25|74|FS|Node.js,React,JavaScript,SQL,PostgreSQL,Kafka,Docker,AWS,Event-driven,CI/CD|fintech|Go,Rust,Ruby,Elixir,Datadog/Grafana,DynamoDB||Remote EU|8
+4486066620|Engineering Lead - Fincrime|Wise|Tallinn|2026-11-25|74|PAY|TypeScript,React,Kubernetes,AWS,Microservices|payments,fintech,transactions,fraud/risk|Terraform||On-site/unspecified|0
+4403610719|Senior Software Engineer, Product Engineering - EU|Ashby|Estonia|2026-11-23|72|FS|TypeScript,Node.js,React,SQL,PostgreSQL,Redis,GraphQL,REST APIs,CI/CD||Kotlin||Remote|4
+4494624432|Senior Software Developer|Kuehne+Nagel|Tallinn|2026-11-25|72|FS|TypeScript,React,JavaScript,SQL,Kafka,Docker,AWS,REST APIs,Microservices,CI/CD||Java,Angular,RabbitMQ||On-site/unspecified|4
+4494968193|Senior Full-Stack Engineer (Front-End Heavy)|Parim Workforce Software|Tallinn|2026-11-25|72|FE|TypeScript,React,JavaScript,SQL,Redis,GraphQL,REST APIs,Next.js,CI/CD|fraud/risk|Go||On-site/unspecified|0
+4447131937|Senior Fullstack Engineer - Customer Risk Assessment|Wise|Tallinn|2026-11-15|72|PAY|TypeScript,React,JavaScript,Microservices|payments,fintech,fraud/risk|Java||On-site/unspecified|0
+4485526038|Senior Full Stack Engineer - EMEA|Deel|Estonia|2026-11-26|71|FS|TypeScript,Node.js,React,JavaScript,SQL,PostgreSQL,Docker,Kubernetes,REST APIs,Microservices,Next.js||Jest/Cypress/Playwright||Remote|8
+4480646532|Software Engineer (Mid-level), Quantum|Glia|Tallinn|2026-12-02|71|FS|Node.js,React,JavaScript,SQL,PostgreSQL,Kafka,Docker,AWS,Event-driven,CI/CD|fintech|Ruby,Elixir,Terraform,TDD,Datadog/Grafana,DynamoDB||Remote|3
+4493776454|Senior Back-End Software Engineer|Scoro|Tallinn|2026-11-23|70|BE|TypeScript,React,JavaScript,SQL,Redis,Elasticsearch,GraphQL,Vue.js,CI/CD,PHP||Go,Angular,TDD||Remote|5
+4494019415|Staff Software Engineer, Fintech|Bolt|Tallinn|2026-11-23|70|PAY|TypeScript,Node.js,React|payments,fintech,ledger|Java,Go,Ruby||Hybrid|5
+4488953539|Senior Fullstack Engineer (m/w/d)|PLACED|Berlin, Germany|2026-11-13|70|FS|TypeScript,Node.js,React,SQL,PostgreSQL,Redis,Docker,AWS,REST APIs,Next.js,CI/CD||Python (primary),GCP,Terraform,Datadog/Grafana||On-site/unspecified|5
+4495839302|Senior Full Stack Engineer|5Blue Software|Estonia|2026-11-27|69|FS|TypeScript,Node.js,React,Docker,REST APIs,MongoDB|payments|Python (primary),Angular,GCP,Azure,Terraform,Jest/Cypress/Playwright||Remote|5
+4495218161|Founding Engineer|3Y Health|Estonia|2026-11-25|69|FS|TypeScript,Node.js,React,SQL,PostgreSQL,AWS,GraphQL,REST APIs,Next.js|payments|Kotlin,Python (primary),Terraform,gRPC,Datadog/Grafana||On-site/unspecified|5
+4495206648|Full Stack Engineer|3Y Health|Estonia|2026-11-25|69|FS|TypeScript,Node.js,React,SQL,PostgreSQL,AWS,GraphQL,REST APIs,Next.js|payments|Kotlin,Python (primary),Terraform,gRPC,Datadog/Grafana||On-site/unspecified|5
+4495223058|AI Product Engineer|3Y Health|Estonia|2026-11-25|69|FS|TypeScript,Node.js,React,SQL,PostgreSQL,AWS,GraphQL,REST APIs,Next.js|payments|Kotlin,Python (primary),Terraform,gRPC,Datadog/Grafana||On-site/unspecified|5
+4439854823|Senior Backend Engineer|Bolt|Tallinn|2026-11-24|68|BE|TypeScript,Node.js,SQL,AWS,Microservices|fraud/risk|GCP,Azure||Hybrid|5
+4403621477|Staff Software Engineer, Product Engineering - EU|Ashby|Estonia|2026-11-22|67|LEAD|TypeScript,Node.js,React,SQL,PostgreSQL,Redis,GraphQL,REST APIs,CI/CD||Kotlin||Remote|4
+4454108532|Software Engineer - Frontend - Studio Team|Restream|Tallinn|2026-11-20|67|FE|TypeScript,Node.js,React,JavaScript,SQL,Docker,Kubernetes,AWS,REST APIs||||On-site/unspecified|0
+4495410032|Full Stack Engineer|Spetsy Marketing|Tallinn|2026-12-02|67|FS|TypeScript,Node.js,React,JavaScript,SQL,PostgreSQL,Docker,Kubernetes,REST APIs,Next.js,PHP||||Remote|3
+4406959582|Sr Software Engineer - Screening Engine|Wise|Tallinn|2026-12-02|67|PAY|SQL,PostgreSQL,Kafka,REST APIs,Microservices|payments,fintech,fraud/risk|Java,RabbitMQ||On-site/unspecified|0
+4461648950|Fullstack Engineer|Wise|Tallinn|2026-11-28|67|PAY|TypeScript,React,JavaScript,SQL,CI/CD|payments,transactions,fraud/risk|Java,TDD||On-site/unspecified|0
+4466211169|Senior Fullstack Engineer (f/m/d)|Upvest|Tallinn|2026-11-21|66|FS|TypeScript,React,SQL,Docker,Event-driven,CI/CD|fintech|Java,Kotlin,Go||Remote EU|4
+4495188114|Founding Full-Stack Software Engineer|Open Ring|Tallinn|2026-12-02|66|FS|TypeScript,Node.js,React,JavaScript,SQL,PostgreSQL,REST APIs,Next.js,Vue.js,MongoDB,PHP||Kotlin,Go,Ruby||On-site/unspecified|5
+4493892700|Senior Product Engineer (TS/NodeJS/Vue)|n8n|Estonia|2026-11-27|66|BE|TypeScript,Node.js,React,JavaScript,Vue.js,CI/CD||Datadog/Grafana||Remote EU|0
+4478786035|Senior Full Stack Software Engineer|Energy Aspects|Athens, Greece|2026-11-11|65|FS|TypeScript,Node.js,React,Redis,Elasticsearch,AWS,REST APIs,Next.js,CI/CD||Go,Jest/Cypress/Playwright||On-site/unspecified|5
+4445744636|Senior Software Engineer|Sony Music Entertainment|Tallinn|2026-11-10|64|FS|TypeScript,React,JavaScript,SQL,Kafka,Elasticsearch,AWS,REST APIs|payments|Python (primary)|Check: 18+ years mentioned|On-site/unspecified|18
+4490353476|Backend Engineer|Monese|Tallinn|2026-11-12|64|PAY|SQL,PostgreSQL,Redis,Kafka,Docker,Kubernetes,AWS,REST APIs,Microservices|payments,fintech|Java,TDD||Remote EU|5
+4212021602|Senior Software Engineer (Fullstack)|Zocks|Budapest, Hungary|2026-11-10|63|FS|TypeScript,Node.js,React,AWS||Java||Remote EU|5
+4481129350|Senior Software Engineer - Rules Platform|Wise|Tallinn|2026-11-12|63|PAY|SQL,Kafka|payments,fintech,fraud/risk|Java,Kotlin||Hybrid|5
+4479380667|Senior Software Engineer - Send High Volume|Wise|Tallinn|2026-11-28|63|PAY|SQL,Kafka|payments,fintech,fraud/risk|Java,Go||On-site/unspecified|0
+4356407405|Senior Software Engineer (f/m/d)|Upvest|Tallinn|2026-11-13|62|FS|SQL,PostgreSQL,Kafka,Docker,Kubernetes,Microservices,Event-driven|fintech|Go||Remote EU|4
+4473747328|Back-End Software Engineer|Scoro|Tallinn|2026-11-26|62|BE|TypeScript,React,JavaScript,SQL,Redis,Elasticsearch,GraphQL,Vue.js,CI/CD,PHP||Go,Angular,TDD||Remote|3
+4318916620|Software Engineer|SISU GROUP|Tallinn|2026-11-27|62|FS|TypeScript,Node.js,React,SQL,PostgreSQL|iGaming|GCP,Terraform||Remote|0
+4485851364|Senior Engineer I, Payments Engineering|Checkout.com|Tallinn|2026-11-27|62|PAY|Microservices|payments,fintech,transactions,fraud/risk|||Hybrid|0
+4483442560|Senior Engineer (Data Platform)|Luminor Group|Tallinn|2026-11-20|62|BE|SQL,Kafka,Docker,Kubernetes,AWS,Event-driven|fintech|Go,GCP,Azure||Hybrid|0
+4490879971|Full Stack Software Engineer (4/5), Avatar Engineering - 24-month fixed term|Netflix|Tartu, Estonia|2026-11-18|61|FS|TypeScript,Node.js,React,SQL,PostgreSQL,Kafka||Java||On-site/unspecified|0
+4196512818|Senior Full-Stack Developer (Rif. 2025-116)|ai.esra|Rome, Italy|2026-11-17|59|FS|Node.js,React,JavaScript,Docker,CI/CD|fraud/risk|Java,Go,C#/.NET,Rust,Angular||On-site/unspecified|5
+4489470348|Senior Software Engineer - Digital Workplace|Canonical|Tallinn|2026-12-01|59|FS|TypeScript,React,SQL,PostgreSQL,Kubernetes||Go||On-site/unspecified|0
+4489982650|Senior Full Stack Engineer (Reach)|Smartly|Helsinki, Finland|2026-12-03|59|FS|TypeScript,Node.js,React|fraud/risk|Go||Hybrid|0
+3866967890|Lead Developer|Reaktor|Turku, Finland|2026-11-23|58|LEAD|TypeScript,Node.js,React,JavaScript,SQL,PostgreSQL,CI/CD||Java,Kotlin,Scala||Hybrid|0
+4403993020|Senior Product Engineer - Rules Platform|Wise|Tallinn|2026-11-23|58|PAY|SQL,Kafka|payments,fraud/risk|Java,Kotlin||On-site/unspecified|0
+4494201225|Staff Platform Engineer, Agentic Engineering|n8n|Estonia|2026-12-02|57|LEAD|TypeScript,Node.js,JavaScript|fraud/risk|||Remote EU|0
+4494656309|Senior Software Engineer - Data Platform|Microsoft|Estonia|2026-11-25|56|BE|Node.js,JavaScript,SQL,REST APIs||Java,C#/.NET,Azure||On-site/unspecified|0
+4493897510|Software Engineer|Stiltsoft|Estonia|2026-11-27|56|FS|TypeScript,React,JavaScript,SQL,Docker,AWS||Java,Kotlin,Datadog/Grafana||Remote|5
+4370685130|Senior Software Engineer - Payment Processing Platform|Wise|Tallinn|2026-11-18|56|PAY|SQL,Microservices|payments,fraud/risk|Java,Go||On-site/unspecified|0
+4475453251|Senior Software Developer - Fraud Risk|Wise|Tallinn|2026-11-20|56|PAY|Kafka,Event-driven|payments,fraud/risk|Java||On-site/unspecified|0
+4489641473|Senior Software Engineer - MAAS|Canonical|Tallinn|2026-12-02|55|FS|TypeScript,React,Docker,CI/CD||Go||On-site/unspecified|0
+4480743814|Senior Backend Engineer - Contacts|Wise|Tallinn|2026-12-02|55|PAY|SQL,REST APIs|payments,fintech|Java,Go,TDD||On-site/unspecified|0
+4480047704|Senior Software Engineer|Veriff|Tallinn|2026-11-12|54|FS|React,SQL,REST APIs,Event-driven,CI/CD||Go||On-site/unspecified|5
+4496290448|FullStack Engineer|Wolt|Tallinn|2026-12-01|53|FS|TypeScript,Node.js,React,MongoDB||Python (primary),Jest/Cypress/Playwright||On-site/unspecified|4
+4283029079|Software Engineer|Nordnet Bank AB|Stockholm, Sweden|2026-11-29|52|FS|TypeScript,Node.js,React,CI/CD|fintech|Java||On-site/unspecified|0
+4486053998|Senior Software Engineer - Cloud Platform|Wise|Tallinn|2026-11-25|52|BE|Kubernetes,AWS,Microservices|payments|Go,Terraform||On-site/unspecified|6
+4474904190|Software Engineer - AML Risk|Wise|Tallinn|2026-11-17|51|PAY|Kafka|payments,fintech,fraud/risk|Java||On-site/unspecified|5
+4488379935|Engineering Lead - Personal Onboarding Verification|Wise|Tallinn|2026-12-02|51|PAY|REST APIs,Microservices,Event-driven,CI/CD|payments,fraud/risk|Java,Go||On-site/unspecified|0
+4493892694|Senior Solutions Engineer (Remote Europe)|n8n|Estonia|2026-12-02|51|FS|JavaScript,Docker,Kubernetes,AWS,CI/CD||Python (primary),GCP,Azure||Remote EU|6
+4489605017|Senior Software Engineer|iOENT|Tallinn|2026-11-10|50|FS|TypeScript,Microservices,Event-driven||Elixir||On-site/unspecified|5
+4463386296|Senior Backend Engineer (f/m/d)|Moss|Tallinn|2026-11-28|50|BE|REST APIs,Microservices,Event-driven|fintech|Java||On-site/unspecified|0
+4485012250|Senior Software Engineer, Media|Glia|Tartu, Estonia|2026-11-25|50|FS|Node.js,SQL,PostgreSQL,Redis,Kafka,Docker,Kubernetes,AWS,Event-driven,CI/CD|fintech|Ruby,Elixir,Terraform,TDD,Datadog/Grafana,DynamoDB,RabbitMQ|Main stack: Ruby|On-site/unspecified|5
+4489462533|Senior Web Engineer|Canonical|Tallinn|2026-12-01|50|FS|Docker,Kubernetes,REST APIs|fraud/risk|||Remote EU|0
+4470313993|Senior Full Stack Engineer (f/m/x)|LiveEO|Berlin, Germany|2026-12-02|49|FS|TypeScript,AWS,REST APIs|fraud/risk|Python (primary)||Hybrid|0
+4497690399|Software Engineer|Relax Gaming Ltd|Tallinn|2026-12-02|48|FS|TypeScript,JavaScript,Event-driven|iGaming|||On-site/unspecified|3
+4496262387|Senior Backend Developer (Node.js / TypeScript) - Healthtech|Leonar|St.-Ouen, France|2026-12-01|48|BE|TypeScript,Node.js||||On-site/unspecified|0
+4474727450|Senior Software Engineer - Startup studio - H/F|LITY|Paris, France|2026-11-24|48|FS|TypeScript,JavaScript|fintech|||On-site/unspecified|0
+4498145273|Senior Frontend Engineer (m/f/d)|AUMOVIO|Timisoara, Romania|2026-12-03|48|FE|TypeScript,Node.js,React,JavaScript,SQL,PostgreSQL,Docker,REST APIs,Vue.js,CI/CD||Python (primary)|Language: German|On-site/unspecified|8
+4489750041|Lead Solutions Engineer|Veriff|Tallinn|2026-11-16|46|LEAD|REST APIs|fintech,fraud/risk|Go||On-site/unspecified|0
+4497266124|Software Engineer (Back-end/Full-stack)|HireRight|Tallinn|2026-12-02|45|BE|SQL,AWS,CI/CD|fraud/risk|Java,GCP,Azure||On-site/unspecified|0
+4488388555|Engineering Lead - Send Convenience|Wise|Tallinn|2026-12-02|45|PAY||payments,fintech|||On-site/unspecified|0
+4493665083|Software Engineer 2 - Native Media Platform|Microsoft|Estonia|2026-11-23|43|BE|Node.js,JavaScript||Java,C#/.NET,Rust||On-site/unspecified|0
+4494746304|Forward Deployed Engineer|Bolt|Tallinn|2026-11-24|43|FS|TypeScript|fraud/risk|Java||Hybrid|5
+4493886913|Forward Deployed Engineer - EMEA|n8n|Estonia|2026-11-27|42|FS|Node.js,Event-driven||||Remote EU|0
+4486760307|Senior Back-End Developer (NodeJS) - Thessaloniki, Patra, Ioannina & Crete|Deloitte|Patras, Greece|2026-12-02|42|BE|Node.js,JavaScript,REST APIs,CI/CD||||Hybrid|8
+4486512055|Staff Software Engineer|Bolt|Tallinn|2026-11-26|41|LEAD|React||||Hybrid|5
+4489978222|Senior Software Engineer (Consumer Service) (m/f/d)|Riverty|Tallinn|2026-11-11|40|PAY|SQL,Kafka,Docker,Kubernetes,REST APIs,Microservices|payments,fintech|C#/.NET,Azure,Terraform,RabbitMQ|Main stack: C#/.NET|Hybrid|5
+4490112175|Senior Software Engineer - Global Coverage|Wise|Tallinn|2026-11-16|36|PAY|SQL,Kafka,Microservices,CI/CD|payments,fintech|Java,Kotlin,Ruby|Main stack: Java|On-site/unspecified|0
+4469981928|Software Engineer|HireRight|Tallinn|2026-11-25|36|FS|SQL||Java||On-site/unspecified|3
+4451409110|Fullstack Engineer - Treasury Money Movement|Wise|Tallinn|2026-11-26|36|PAY|React,SQL,REST APIs,Microservices,CI/CD|payments,fintech,reconciliation|Java|Main stack: Java|On-site/unspecified|3
+4482703644|Product Engineer|Iute Group|Tallinn|2026-11-13|34|PAY|SQL,PostgreSQL,Docker,Kubernetes,AWS,REST APIs,Microservices,Vue.js|payments,fintech|Java|Main stack: Java|On-site/unspecified|0
+4486243287|Senior Platform Engineer|XM|Estonia|2026-11-06|32|BE|Kafka,Docker,Kubernetes,AWS,CI/CD|fraud/risk|Go,Python (primary),Terraform,Datadog/Grafana|Main stack: Python|Remote|5
+4479140325|Senior Fullstack Developer med AI-fokus|Accelerate Sverige|Gothenburg, Sweden|2026-11-27|31|FS|TypeScript,React,JavaScript,Docker|fraud/risk|C#/.NET,Angular,Azure|Main stack: C#/.NET|Hybrid|0
+4491190255|Senior Backend Developer (Tallinn)|Hurtigruten|Tallinn|2026-11-16|30|BE|Docker,Kubernetes,GraphQL,REST APIs,Event-driven,CI/CD|transactions|C#/.NET,Azure,Terraform|Main stack: C#/.NET|Hybrid|5
+4490318491|Senior Software Engineer - AI Agents & Cloud Platform (Cast Pilot team)|Cast AI|Estonia|2026-11-12|27|BE|SQL,PostgreSQL,Kubernetes,AWS,REST APIs,CI/CD||Go,GCP,Azure,Terraform,gRPC,Datadog/Grafana|Main stack: Go|Remote EU|0
+4494620074|Staff Software Engineer|Wrike|Tallinn|2026-11-25|26|LEAD|SQL,PostgreSQL,Redis,Kafka,Docker,Kubernetes||Java,Datadog/Grafana,RabbitMQ|Main stack: Java|Remote|0
+4393405939|Engineering Lead - Payout Core|Wise|Tallinn|2026-11-23|26|PAY|SQL,Microservices|payments,fintech|Java,Kotlin,Go|Main stack: Go|On-site/unspecified|0
+4411351912|Senior Software Engineer|HireRight|Tallinn|2026-11-19|21|FS|SQL,Event-driven||Java|Main stack: Java|On-site/unspecified|5
+4489631780|Senior Software Engineer (Backend)|Canonical|Tallinn|2026-12-02|20|BE|SQL,PostgreSQL||Python (primary)|Main stack: Python|Remote EU|0
+4489981298|Software Engineer (m/f/d)|Riverty|Tallinn|2026-11-11|20|PAY|REST APIs,Event-driven|payments,fintech|C#/.NET,Angular,Azure|Main stack: C#/.NET|Hybrid|0
+4423605951|AI-Driven Software Engineer|Nortal|Tartu, Estonia|2026-11-24|17|FS|||Java|Language: Estonian|On-site/unspecified|0
+4480794868|Software Engineer - Platform|DefSecIntel Solutions|Tallinn|2026-11-11|10|BE|Docker,CI/CD||Python (primary)|Main stack: Python|On-site/unspecified|0
+4445948774|Software Engineer|Nortal|Tallinn|2026-11-24|0|FS|||Java|Main stack: Java;Language: Estonian|On-site/unspecified|0
+IND:aagt8xgjmq79|Senior Fullstack Engineer|Kevel|Remote (UK, PT, ES, DE, HU or other EU)|2026-11-11|78|FS|TypeScript,Node.js,React,SQL,Docker,Kubernetes,AWS,REST APIs,CI/CD|transactions|Clojure/JVM,GCP,Terraform||Remote EU|0
+IND:aacqmv624wbg|Senior Software Engineer (Staff level, Prerender)|saas.group|Remote (work from anywhere)|2026-11-30|43|LEAD|TypeScript,Node.js,AWS,CI/CD||Go,TDD|10+ yrs asked|Remote EU|10

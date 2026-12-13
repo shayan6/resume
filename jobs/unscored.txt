@@ -1,0 +1,360 @@
+4493175983|Senior Fullstackutvecklare till Svea Bank|Svea Bank|Solna, Stockholm County|2026-11-22
+4497691160|Senior Full-Stack Engineer - Core Engine|Taktile|Iasi|2026-12-02
+4492102072|Senior Fullstackutvecklare|Adavo|Gothenburg|2026-11-18
+4466419704|Senior Full Stack Entwickler:in (d/m/w) - Multibanking - Remote|Lexware|Freiburg|2026-11-15
+4484465436|Senior Softwareentwickler*in/Web Developer Full Stack (all genders)|gastromatic|Darmstadt|2026-11-26
+4495470361|Cloud Full-stack Senior Developer with French|Inetum|Bucharest|2026-12-03
+4491131842|Senior Full Stack Engineer - ClickStack|ClickHouse|Amsterdam|2026-11-17
+4481115406|Senior Full-Stack Software Developer|ITT Inc.|Athens|2026-11-12
+4494338201|(Senior) Full Stack Engineer (Typescript) - Client Alliance (m/f/x)|Scalable Capital|Munich|2026-11-24
+4487807598|Senior Fullstack Developer (m/f/d)|T-Systems Iberia|Valencian Community|2026-11-10
+4494823787|Développeur Full Stack Senior H/F|OMNES Education|Greater Paris|2026-12-01
+4494106037|Cloud Full-stack Senior Developer with French|SII Group Romania|Bucharest|2026-11-24
+4474785694|Senior Full-Stack Engineer, Generative AI @Marsh Tech|Marsh|Cluj-Napoca|2026-11-14
+4488766906|Senior Fullstack Developer – React / Node.js|CLEEVEN|Besançon|2026-11-08
+4482872999|Senior Full Stack Engineer (BCN)|Lexroom|Barcelona|2026-11-14
+4483461871|Senior Full Stack Engineer (Node/React) - Remote|Kake|Bucharest|2026-11-26
+4492603726|Desarrollador/a FullStack Senior Springboot/Angular|FERCHAU Spain|Alicante|2026-11-23
+4489270235|Full-Stack Senior Software Engineer - OLAP Knowledge|Conga|Sofia|2026-11-12
+4488155955|Senior Fullstack Developer|Affinity|Lisbon|2026-11-06
+4492521143|Senior Fullstack Developer|WayOps|Madrid|2026-11-19
+4443390114|Senior Full Stack Entwickler:in (d/m/w) - Prozessautomatisierung|Lexware|Freiburg|2026-11-28
+4468383184|Développeur Senior Full-stack H/F|Devoteam|Nantes|2026-11-20
+4497130424|Senior Fullstack Engineer (all genders)|reev|Zagreb|2026-12-03
+4496631196|(Senior) Full Stack Developer (m/w/d)|Skleo Health|Düsseldorf|2026-12-01
+4495041178|Senior Fullstack Engineer|TRACT|Amsterdam|2026-11-26
+4487687547|Senior Full-Stack Software Engineer|Welcome Pickups|Athens|2026-11-09
+4495255642|DEVELOPPEUR FULL STACK SENIOR F/H|Médiane Système|Lyon|2026-11-26
+4494535322|(Senior) Fullstack Entwickler:in Azure (m/w/d)|Trianel GmbH|Aachen|2026-11-30
+4487843314|Senior Full-Stack Engineer – AI-First Healthcare Platform|MaxIT Consulting|Barcelona|2026-11-10
+4487792538|Senior Full Stack Developer – Cloud Native, kaupan toimiala|CGI|Helsinki|2026-11-27
+4492629290|Senior Full Stack Developer|CardTrader|Padua|2026-11-23
+4492840855|Senior Full Stack Engineer|Blexity|Barcelona|2026-11-20
+4495324324|Senior Fullstack Software Engineer ReactJS - Paris - H/F|Free|Paris|2026-11-27
+4492597000|Senior Fullstack Softwareentwickler:in|ACP Gruppe|Vienna|2026-11-20
+4492455689|Senior Full Stack Engineer - Dublin|RapidRatings|Dublin|2026-11-19
+4467994122|Senior Full Stack Engineer|Thought Machine|Lisbon|2026-11-18
+4489937696|Senior fullstackutvecklare till Softronic Göteborg|Softronic|Gothenburg|2026-11-11
+4494381711|Senior Fullstack Engineer - React & NestJS|Zühlke Group|Sofia|2026-11-24
+4491169727|Développeur Fullstack senior H/F|ALCYON France|Lyon|2026-11-17
+4491723177|Senior Full-Stack Developer:in Cloud & Plattformen|HDI Group|Hannover|2026-11-17
+4494393648|Senior Full Stack Developer|evoke|Bucharest|2026-11-24
+4365805808|Senior Fullstack Developer|DSV - Global Transport and Logistics|Lisbon|2026-11-24
+4403958625|Senior Fullstack Softwareentwickler (m/w/d) Cloud Anwendungen|Wolters Kluwer|Ludwigsburg|2026-11-21
+4473273410|Sr. Software Engineer|Certara|Budapest|2026-11-12
+4493952318|Développeur Full Stack JS/TS Senior|Talent Sourcing|Lyon|2026-11-23
+4485847733|Senior Fullstack Entwickler - AI & Digital Platforms (m/w/d)|SCHWAPe Holding AG|Berlin|2026-11-05
+4472152090|Senior Full Stack Software Engineer - European Commission|Ayesa Digital|Luxembourg|2026-11-23
+4485831545|Senior Full-Stack Engineer (m/f/d)|Buying Labs|Hamburg|2026-11-05
+4492461595|Senior Full Stack Engineer|Ciklum|Bratislava|2026-11-19
+4495309940|Senior Fullstack Engineer - Seller Center (all genders)|ABOUT YOU|Hamburg|2026-11-27
+4488811414|Senior Professional Fullstack Developer - IT Handelssysteme (m/w/d)|BayernLB|Munich|2026-11-08
+4495189699|Senior Full Stack Software Engineer (all humans)|Erste Bank und Sparkasse|Bratislava|2026-12-02
+4494673042|Senior Fullstack Engineer (m/f/d) - AI Health tech|voize|Berlin|2026-11-25
+4490578005|Développeur Fullstack Senior|Sancare|Paris|2026-11-13
+4430461687|Senior Full Stack Engineer (React, Node & Nest) - Tieto Tech Consulting (m/f/d)|Tieto|Sofia|2026-11-24
+4494823534|Senior Full Stack Developer (m/w/d) - bisure GmbH|blau direkt|Münster|2026-12-01
+4490049092|Senior Backend Developer (Node.js)|Droids On Roids|Wroclaw|2026-11-11
+4489286836|Senior Node.js Developer|InnoWave|Lisbon|2026-11-12
+4496260311|Senior Backend Engineer - Node.js / AWS Serverless|L'Atelier|Paris|2026-12-01
+4486895111|Senior Node.js / TypeScript Engineer|OANDA|Cracow|2026-11-03
+4494920340|Senior Backend Engineer|URBAN LINKER|Paris|2026-11-25
+4495188570|Senior Node.js Developer (German Speaking) - Romania|EVA's|Bucharest|2026-12-03
+4495025547|Senior Back-end Engineer - Typescript/NodeJS|Jobgether|Germany|2026-11-26
+4431127040|Senior Backend Engineer|Almedia|Berlin|2026-11-18
+4492534868|Senior Backend Engineer - Distribution|Shotgun|Paris|2026-11-20
+4490933743|Senior Backend Engineer|WayOps|Madrid|2026-11-16
+4477593721|Développeur Back-End Node.js Senior (H/F)|VISEO|Lyon|2026-11-25
+4495505603|Senior Backend Engineer – Node.js, TypeScript & AI|Archer Recruitment|Dublin|2026-11-26
+4494142567|(Senior) Backend Engineer (m/f/d)|fulfillmenttools|Cologne|2026-11-24
+4488534513|Senior Backend Software Engineer (Node.js & TypeScript) - Madrid - Híbrido|Indra Group|Madrid|2026-11-12
+4495065629|Senior Node.js Developer|UR Tech Jobs|Cracow|2026-11-27
+4494663401|Senior Backend Engineer, Publisher ecosystem|Apify|Brno|2026-11-25
+4496774078|Senior Node.js Developer|iteo|Katowice|2026-12-01
+4495510706|Senior Software Engineer, Backend - User Applications|Protex AI|Dublin|2026-11-26
+4485336738|Senior Software Engineer - Node.js/TypeScript (x/f/m)|Doctolib|Berlin|2026-11-21
+4496252889|Senior Node.js Developer|Snatch UP Jobs|Skawina|2026-12-01
+4473621982|Senior Backend developer - Typescript F/H|Tiime|Paris|2026-11-17
+4326350722|Senior Backend Engineer|ClickUp|Hungary|2026-11-18
+4495079082|Senior Backend Engineer (Node.js)|UR Tech Jobs|Cracow|2026-11-27
+4444962681|Senior Back-end Engineer Node.Js - Wizz|Wizz App|Paris|2026-12-02
+4478999485|Senior Node.js Developer|Twin Harbour Interactive|Valletta|2026-11-17
+4496243809|Senior Backend Developer (M/F)|Roundtable|Paris|2026-12-01
+4491727249|(Senior) Backend Engineer (m/w/d)|fulfillmenttools|Cologne|2026-11-17
+4486039366|Senior Backend Engineer (Node.js / Typescript)|TalentCo|Portugal|2026-11-25
+4496376239|Senior Software Engineer - Node - Search Inference - Platform|Elastic|Greece|2026-11-30
+4488847239|Senior Backend Developer|Tissington|Pescara|2026-11-09
+4494539221|Senior Backend Developer – TypeScript / Node.js (m/w/d)|eurorad Deutschland GmbH|Cologne|2026-11-30
+4482216554|Senior Backend Engineer, Actors|Apify|Prague|2026-11-10
+4497151225|Senior Backend Developer - Omni Core Platform|Omni|Stockholm|2026-12-03
+4491627100|Senior Software Engineer – Backend|north.io GmbH|Kiel|2026-11-19
+4496265281|Senior Backend Developer|Snatch UP Jobs|Niepolomice|2026-12-01
+4493512861|Senior Software Engineer|Kantar|Porto|2026-11-22
+4467971181|Senior Software Engineer – Integrations|Aircall|Madrid|2026-11-18
+4496647220|Senior Software Engineer|TeamSystem|Bergamo|2026-12-02
+4491483826|Senior Backend Engineer - ClickStack|ClickHouse|Amsterdam|2026-11-18
+4472911125|Node.JS Senior Developer|Cognizant|Romania|2026-11-27
+4469307638|Senior Backend Engineer (f/m/d)|Predium|Munich|2026-11-29
+4414924526|Senior Backend Developer (Node.Js)|Basic-Fit|Tilburg|2026-11-11
+4494416879|Senior Backend Engineer|Entravision Digital|Barcelona|2026-11-24
+4495403440|Senior AI & Backend Engineer|CrowdFarming|Madrid|2026-12-02
+4471399937|SENIOR BACKEND DEVELOPER - FINTECH|Sabina Divosi - Headhunter & Talent Partner|Madrid|2026-11-22
+4496264338|Senior Backend Developer - Toulouse (M/F)|Roundtable|Toulouse|2026-12-01
+4498148646|Backend Developer (Senior/Mid)|OBDeleven|Kaunas|2026-12-03
+4469483431|Senior Backend Engineer - Orders Team|Instabee|Stockholm|2026-11-26
+4493381607|Senior Backend Software Engineer - Consumer Banking|Scalapay|Milan|2026-11-22
+4483456224|Senior AI Backend (NodeJS) Engineer|MEDvidi|Barcelona|2026-11-22
+4337722645|Senior Backend Engineer - Platform Team|Legora|Malmo|2026-11-18
+4486510361|Sr. Software Engineer (Backend) - Portugal +351|Lively, Inc.|Portugal|2026-12-02
+4489083901|Senior Backend Engineer — Backoffice|Impress|Barcelona|2026-11-11
+4494585856|Senior Backend Developer (m/w/d)|KEOZ GmbH|Mönchengladbach|2026-11-30
+4497600809|(Senior) Software Engineer (m/w/d) JavaScript / TypeScript / AI|AI LABS GmbH|Düsseldorf|2026-12-02
+4470317854|Senior Backend Engineer - Search & Discovery (all genders)|ABOUT YOU|Hamburg|2026-11-12
+4494486970|Senior Node.js Developer (Poland)|Flosum|Poland|2026-11-25
+4492788964|Senior Back-end Developer|Unlikely Technology|Paris|2026-11-20
+4459062410|Senior Software Engineer (TikTok)|Smartly|Helsinki|2026-11-20
+4490377552|Senior Backend Engineer|Humans.tech|Italy|2026-11-13
+4494496463|Senior Node.js Developer (Portugal)|Flosum|Portugal|2026-11-25
+4467559210|Senior Full Stack Developer – Node.js / TypeScript|Haystack People|Rijswijk|2026-11-30
+4471965811|Senior Back-End Engineer (Europe, Middle East)|Cornerstone Global Partners|Brussels|2026-11-18
+4493050824|Senior Backend Engineer|Adwake|Barcelona|2026-11-24
+4316702821|Senior Back-End Software Engineer (H/F/X)|Kolecto|Paris|2026-11-16
+4487035062|Senior Backend Engineer – AppSec Solution Group|Commit|Warsaw|2026-11-03
+4481374535|Senior Node.js Backend Engineer|Vista|Hamburg|2026-11-13
+4429876635|Senior Backend developer Next-Node-Nest - CDI (F/H)|Tiime|Paris|2026-11-23
+4486598736|Senior Backend Developer|Connected Cars|Copenhagen|2026-11-05
+4492802889|Senior Back-End Engineer|Rechat|Madrid|2026-11-20
+4440839109|Senior Backend Engineer (Boosters)|Playson|European Union|2026-11-19
+4494698061|Senior Backend Engineer|Acoru|Spain|2026-11-25
+4490737085|Senior Full Stack Engineer|Parser|Spain|2026-11-13
+4492057154|Senior Backend Software Engineer – Shipment|Forto|Berlin|2026-11-18
+4490395285|Senior Software Engineer (ChatGPT Ads)|Smartly|Helsinki|2026-11-12
+4487478821|Senior Backend Engineer (m/f/d)|ACTIMI|Stuttgart|2026-11-10
+4493852219|Senior Software Developer m/w/d Backend|FLYERALARM|Würzburg|2026-11-26
+4495926680|Senior Software Engineer|Aircall|Madrid|2026-11-30
+4491191808|Senior Backend Engineer - Growth (Ecommerce)|Impress|Barcelona|2026-11-17
+4481572344|Senior Software Engineer (AML Team)|SEON|Budapest|2026-12-01
+4482431970|Senior Backend Developer (Delta Team) - Barcelona|Biorce|Barcelona|2026-12-03
+4495324226|Senior TypeScript Software Engineer (AI Augmented) - F/H/X|Eleven Labs|Paris|2026-11-27
+4492955118|Senior Software Engineer (TypeScript, Node) - SSC|Elastic|Portugal|2026-11-20
+4378602444|Senior Full-Stack Developer (NodeJS/Typescript) (m/f/x)|osapiens|Mannheim|2026-11-13
+4496272214|Senior TypeScript Engineer|Snatch UP Jobs|Cracow|2026-12-01
+4494637249|Senior Full Stack Software Engineer (w/m/d) – React, Node.js, TypeScript + AI|smartclip|Berlin|2026-11-25
+4495065626|Senior TypeScript Engineer|UR Tech Jobs|Cracow|2026-11-27
+4496345674|Senior Software Engineer|BAO|Paris|2026-11-30
+4375683561|Senior Full-Stack Developer (NodeJS/Typescript)|osapiens|Madrid|2026-11-28
+4479843515|Senior Software Engineer with React Native - Tieto Tech Consulting (m/f/d)|Tieto|Sofia|2026-11-27
+4488940566|Senior Fullstack Developer (Node/React/AWS)|ITDS|Warsaw|2026-11-13
+4494815549|(Senior) Fullstack Entwickler (m/w/d) Node.js|ticket i/O GmbH|Germany|2026-12-01
+4488254384|Senior Software Engineer (Frontend focused)|GetYourGuide|Berlin|2026-12-03
+4469120449|Senior Full Stack Software Engineer (w/m/d) – React, Node.js, TypeScript + AI|Instaffo|Berlin|2026-11-21
+4432257810|Senior / Staff Software Engineering (m/f/d) - Payments & Subscription|Axel Springer Tech GmbH|Berlin|2026-11-17
+4495171458|Senior Fullstack Engineer (TypeScript)|CryptoNext Security|Paris|2026-11-07
+4492393598|Senior Software Engineer (H/F)|Mobiskill - WEFY Group|Lyon|2026-11-23
+4417736594|Senior Software Engineer|Beamy|Paris|2026-11-22
+4491920949|Senior Full Stack Engineer (TypeScript / Node.js)|Storyteq|Amsterdam|2026-11-20
+4496317565|Senior Full-Stack Engineer – Audio Collection Platform (M/W/D)|JT AI Labs|Paris|2026-11-27
+4491902297|Senior Typescript Developer (f/m/d)|SIDESTREAM|Germany|2026-11-20
+4456501432|Senior Full Stack Engineer - APAC/EMEA|Deel|Greece|2026-11-18
+4494680487|Senior Software Engineer France (f/m/x)|Groupe SeLoger|Paris|2026-11-25
+4468918563|Senior Fullstack Engineer|Kpler|Athens|2026-11-26
+4495326319|Senior Fullstack Engineer|Siena AI|Valladolid|2026-11-27
+4462779819|Senior Full Stack Engineer (all genders)|akeno|Hamburg|2026-11-28
+4412964781|Senior / Staff Software Engineer|Motion (Creative Analytics)|Portugal|2026-11-23
+4488220047|Senior Software Engineer (Frontend)|JobCloud SA - jobup.ch - jobs.ch|Porto|2026-11-11
+4488028312|Senior Software Developer|PriceShape|Aarhus|2026-11-05
+4487163677|Senior AI-Native Software Engineer – TypeScript (m/w/d)|Solarize|Berlin|2026-11-09
+4497221461|(Senior) Full-Stack Engineer - Frontend-leaning - Platform Team (f/m/d) - Berlin|bunch|Berlin|2026-12-01
+4491155072|Senior CMS Full Stack Developer Storyblok (all genders)|adesso SE|Paderborn|2026-11-17
+4460009771|Senior Software Engineer (Node.js / React)|Cognizant|Kaunas|2026-11-26
+4495333695|Développeur Senior Full-Stack Typescript|Everping|Paris|2026-11-27
+4489451183|Senior Full-Stack Engineer (TypeScript)|ZABEL|Munich|2026-11-10
+4497034571|Senior Front-end Developer for GenAI|Danske Bank|Vilnius|2026-12-01
+4491937803|Senior Software Engineer|Skalar – Digitale Steuerberatung|Munich|2026-11-20
+4395301200|Sr. Fullstack Engineer - Growth & Retention|TV4|Stockholm|2026-11-26
+4487850081|Senior Payments Engineer – Ledger & Backend Systems (Fintech)|MaxIT Consulting|Madrid|2026-11-10
+4419408919|Senior Product Engineer - Payments Team|WeTravel|Amsterdam|2026-11-15
+4498122990|Senior Software Engineer (Banking/Payments)|Bullish|Almada|2026-12-03
+4492076816|Senior Backend Engineer - Crew Payment|leboncoin|Paris|2026-11-18
+4486987638|Senior Backend Engineer CO&MA Team|ConnectPay|Vilnius|2026-11-06
+4486979762|Senior Backend Engineer in CI&CB Team|ConnectPay|Vilnius|2026-11-06
+4477203821|Senior Software Engineer|Thunes|Barcelona|2026-11-23
+4463052417|Senior Backend Engineer - Payments|bsport|Barcelona|2026-11-17
+4482209512|Senior Backend Engineer, Payments|Vinted|Vilnius|2026-11-18
+4491922133|Senior Software Engineer, Growth Engineering - Payments|SiriusXM|Dublin|2026-11-20
+4497843608|Senior Staff Software Engineer - Remittances|Nubank|Berlin|2026-12-02
+4471302058|Staff Software Engineer, Financial Platform|Whatnot|Dublin|2026-12-01
+4493969410|Staff Backend Engineer - Payment|Ajaib|Poland|2026-11-24
+4492978599|Senior Software Engineer, Cloud Payments|MongoDB|Dublin|2026-11-20
+4495588850|Senior Software Engineer - Wallet|Spendesk|Barcelona|2026-11-27
+4488882957|Senior Software Engineer (Backend): Crypto Payments|BVNK|Sofia|2026-11-09
+4486363532|Senior Software Engineer HF|HiPay|Nantes|2026-11-25
+4492086250|Senior Software Engineer, International Payments|Toast|Dublin|2026-11-18
+4494936320|Senior Software Engineer|Monzo|Barcelona|2026-11-25
+4486211747|Senior Backend Engineer - Lending|Lunar|Stockholm|2026-11-06
+4478044721|Senior Software Engineer, Billing GitHub|Microsoft|Prague|2026-11-22
+4496604873|Lead Software Engineer – Payments|OrderYOYO|Berlin|2026-11-06
+4494827638|Senior Software Engineer - Local payments|PPRO|Berlin|2026-12-01
+4450292201|Senior Software Engineer (Money Flows)|Ebury|Málaga|2026-11-22
+4484819981|Senior Backend Developer|MAJORITY|Stockholm|2026-11-30
+4487955600|Staff Backend Engineer|VIALET|Vilnius|2026-11-09
+4495167024|Lead Software Engineer – Payments|Jobgether|Netherlands|2026-12-02
+4492410382|Senior Software Engineer (Microservices & PostgreSQL)|Realta|Limerick|2026-11-19
+4490730564|Senior Front-end Engineer|Cognyte|Sofia|2026-11-13
+4496902011|Senior Software Engineer (Frontend)|Axiomatic_AI|Barcelona|2026-12-02
+4482088919|Ingénieur Front-end Senior React (F/H)|Cabinet EKINOX|Levallois-Perret|2026-11-12
+4484056416|Senior Front-End Engineer (React) - Personalization|Picnic Technologies|Amsterdam|2026-11-17
+4489190100|Senior Frontend Engineer|Almedia|Berlin|2026-12-01
+4491389540|Senior Frontend Engineer|SSMART S.A.|Mandra, Attiki|2026-11-19
+4493807449|Senior Frontend Engineer|SumUp|Cologne|2026-11-26
+4488175108|Senior React Developer|Affinity|Lisbon|2026-11-06
+4434559797|Senior Frontend developer– React|Nexer Group|Gothenburg|2026-11-13
+4480646713|Senior Frontend Engineer|SCYTALYS S.A.|Neo Psychiko, Attiki|2026-11-20
+4495458635|Senior React Frontend Engineer|Ubique Systems|Wroclaw|2026-12-03
+4489727822|Senior Frontend Developer|Scaleway|Paris|2026-11-16
+4364334126|Développeur front-end Senior React / Next.js H/F|SQLI|Levallois-Perret|2026-11-17
+4490863649|Desarrollador Frontend Senior (AI-First)|Hays|Madrid|2026-11-18
+4492700583|Senior Frontend Engineer (React / Angular)|VISEO IBERIA|Madrid|2026-11-19
+4490306526|Senior Frontend Software Engineer (React)|Luxoft|Cracow|2026-11-12
+4493014018|Senior Frontend Developer React - Person & Taxes|DKB Code Factory GmbH|Valencia|2026-11-24
+4479822034|Senior Front End Developer (React)|Conflux|Utrecht|2026-11-11
+4495400416|Senior Frontend Developer - TS/React - €120K|Oliver Bernard|Madrid|2026-12-02
+4494108452|Senior Frontend Engineer (React)|hiberus|Spain|2026-11-24
+4494683180|Senior React Developer – React & TypeScript (Madrid, 4 days onsite)|Luxoft|Madrid|2026-11-27
+4496902569|Senior Front-end Engineer|Impress|Barcelona|2026-11-20
+4492735110|Senior Frontend Engineer|Peec AI|Berlin|2026-11-19
+4493831245|Senior Frontend Developer - React|MOXIS - European e-Signatures|Graz|2026-11-26
+4487140793|Senior Fullstack (Frontend) Developer - Real-Time Data & Visualisation - Leipzig - 75k|Next Ventures|Leipzig|2026-11-09
+4490304633|Senior Frontend Software Engineer|Luxoft Poland|Cracow|2026-11-12
+4486989987|Software Engineer – Senior React Developer|GRiT Solutions|Lisbon|2026-11-06
+4487966644|Senior Software Engineer - Web|Dashlane|Greater Paris|2026-12-02
+4447053263|Senior Frontend Engineer (React)|Ubiquiti Inc.|Stockholm|2026-11-16
+4496353312|Senior frontendutvecklare (React) till CM1|Softronic|Stockholm|2026-11-30
+4493855144|Senior Frontend Engineer|Trading 212|Sofia|2026-11-26
+4476783657|Senior Product Engineer (Web Frontend)|Tobii Dynavox|Stockholm|2026-11-20
+4494532934|Senior Frontend Engineer|Ding|Bucharest|2026-11-30
+4494647512|Senior Frontend Developer|Divio|Germany|2026-11-25
+4433960526|Senior Front-End Developer (Rif. 2026-218)|ai.esra|Rome|2026-11-30
+4498138971|Lead / Senior Frontend Developer|Acronis|Sofia|2026-12-03
+4491873786|Senior Frontend Developer (React / Next.js) - Migración de e-commerce|CONVOTIS Iberia|Málaga|2026-11-18
+4496929006|Senior Frontend Developer (m/w/d)|XXXLdigital|Linz|2026-12-02
+4486789154|(Senior) Frontend Engineer - Webstack (all genders)|ABOUT YOU|Hamburg|2026-11-05
+4492957455|Senior Frontend Developer (React / TypeScript)|GemPool Recruitment|Ireland|2026-11-20
+4488834343|Senior React Developer|valantic Romania|Romania|2026-11-09
+4488609075|Senior Software Engineer (Front-End), Poland|OneRail|Cracow|2026-12-02
+4492573717|Senior Frontend Engineer (React / Angular)|NTT DATA Europe & Latam|Seville|2026-11-20
+4498155295|Senior Frontend Engineer (Full Stack)|Mijndomein|Almere|2026-12-03
+4478917328|Senior Frontend Software Engineer|Xoople|Tres Cantos|2026-11-13
+4495970656|Senior Frontend Ontwikkelaar|Haystack People|Delft|2026-11-30
+4472633444|Senior Frontend Engineer|Legion Technologies|Bucharest|2026-11-12
+4492199057|Staff Frontend Engineer|Corsearch|Bucharest|2026-11-19
+4493404569|Senior Frontend Engineer|Cox Automotive Europe|Lisbon|2026-11-25
+4487562953|Senior Software Engineer|GoodLeap|Occitanie|2026-12-03
+4489953340|Senior Frontend Developer|THRYVE|Munich|2026-11-11
+4484999084|Senior Front End Software Engineer, SDK|Entrust|Lisbon|2026-12-03
+4495272545|Senior Frontend Developer|Seargin|Poland|2026-11-26
+4482110957|Senior Frontend Developer|Capgemini Engineering|Malmo|2026-11-12
+4493874594|Senior Frontend Developer|Extia|Bucharest|2026-11-27
+4495901293|Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)|Jobgether|Germany|2026-11-30
+4496909314|Senior React/Next Developer|Flügger group A/S|Gdansk|2026-12-02
+4486432041|Senior Software Engineer (Editor)|Smartly|Helsinki|2026-11-24
+4492580348|Senior Frontend Engineer (React/Angular)|VISEO IBERIA|Madrid|2026-11-20
+4495418163|Senior Frontend Engineer|Insurify|Sofia|2026-12-02
+4454022676|Senior Front-End Engineer|Vivid Resourcing|Brussels|2026-12-02
+4482526046|Senior Front-End Software Engineer|Deltatre|Italy|2026-11-24
+4493644687|Senior Frontend Engineer (Hybrid)|Colliers|Madrid|2026-11-23
+4369690697|Senior Software Engineer (React)|Kingfisher plc|Cracow|2026-12-03
+4494188385|Senior Frontend Product Engineer (all genders)|HelloFresh|Warsaw|2026-11-24
+4494556209|Senior Frontend Engineer|FarmAct|Augsburg|2026-11-30
+4463902251|Senior Frontend Engineer|Intermedia Intelligent Communications|Portugal|2026-11-14
+4494620170|Senior Front End Engineer, Document Experience|Entrust|Funchal|2026-11-25
+4495981797|Senior Frontend Developer|Novicell|Aarhus|2026-11-30
+4477129823|Medior / Senior Front-end Engineer|iO|Rotterdam|2026-11-19
+4492188584|Senior Frontend Engineer - Checkout (all genders)|ABOUT YOU|Hamburg|2026-11-19
+4497696796|Senior Client-Side Developer - TypeScript|Methodius IT Recruitment|Dublin|2026-12-03
+4495010499|Senior Software Frontend - EdTech|URBAN LINKER|Greater Paris|2026-11-26
+4487566644|Senior Front-end Engineer with React|Sigma IT Poland|Wroclaw|2026-11-04
+4496988323|Senior Software Engineer (H/F)|Stryker|Rennes|2026-12-02
+4496336317|Senior Frontend Engineer|BlueDolphin|Utrecht|2026-11-30
+4490370698|Senior Frontend Engineer|Humans.tech|Italy|2026-11-13
+4493506016|Senior Frontend Engineer|Chora A/S|Aalborg|2026-11-22
+4494662613|Software Engineer / Senior Software Engineer – Portfolio Analysis|SimCorp|Copenhagen|2026-11-25
+4439985917|Senior Backend Software Engineer - Consumer Growth|Satispay|Milan|2026-11-26
+4303042063|Senior Software Engineer|Finastra|Paris|2026-11-22
+4483111539|Senior Backend Engineer - Securities Trading|Bitvavo|Amsterdam|2026-11-14
+4496332799|Senior Backend Engineer - Custody|Bitvavo|Amsterdam|2026-11-30
+4493650007|Senior Software Engineer (Backend)|Kreditz|Danderyd|2026-11-23
+4497895119|Senior Software Engineer|Bullish|Almada|2026-12-03
+4488323168|Bliv vores Senior Software Engineer|Nykredit|Copenhagen|2026-11-17
+4492466414|Senior Backend Engineer - Connect Team|Riskified|Lisbon|2026-11-19
+4480461633|Senior Software Engineer (Full-Stack)|Ripple|Dublin|2026-12-02
+4464245469|Senior Software Engineer|Mastercard|Lisbon|2026-11-15
+4489727965|Senior Software Engineer (Backend): Fiat - Collections|BVNK|Sofia|2026-11-16
+4495304430|Senior Software Engineer, Post-Trade Platform|Flow Traders|Amsterdam|2026-11-27
+4492599676|Senior Backendutvecklare till Svea Bank|Svea Bank|Solna|2026-11-20
+4495306460|Senior Software Engineer, OTC Trading|Flow Traders|Amsterdam|2026-11-27
+4477997701|Senior Software Engineer with quantitative focus (m/f/d)|Solactive|Berlin|2026-11-26
+4494685982|Senior Backend Engineer - Product (Remote)|Finom|Spain|2026-11-25
+4425318149|Senior React Native Engineer|Anyfin|Stockholm|2026-11-25
+4491623653|Senior Backend Engineer - Identity|SumUp|Cologne|2026-11-19
+4487104256|Staff Software Engineer, Frontend - Fintech Platform (m/f/n)|InPost|Warsaw|2026-11-30
+4483660543|Senior Software Engineer, Fullstack (Repayments UX)|Affirm|Spain|2026-11-18
+4484379026|Senior/Staff Software Engineer, Ledger, Remote (Europe)|edenity.|European Union|2026-11-30
+4492460230|Senior Product Engineer|Sumary|Copenhagen|2026-11-19
+4495425520|Frontend Engineer (Mid / Senior)|Creator Technologies|Bulgaria|2026-12-03
+4496622017|Senior Frontend Engineer|Excelsior Works|Sofia|2026-12-01
+4480041046|Staff Fullstack Engineer, Retail (m/f/d)|Redcare Pharmacy|Berlin|2026-11-12
+4465841605|Senior Software Engineer|Capital on Tap|Lisbon|2026-11-17
+4497686606|Senior Full-Stack Engineer - Platform|Taktile|Iasi|2026-12-02
+4491506312|Senior Software Engineer|SeQura|Spain|2026-11-16
+4429406648|Tech Lead Node.js F/H|Onepoint|Bordeaux|2026-11-19
+4486251956|Technical Lead / Full Stack Engineer - TypeScript - React - Node.js|Palatin|Madrid|2026-11-21
+4397349499|Backend Engineering Lead (TypeScript /Node.js)|Voodoo|Paris|2026-11-27
+4491766926|Tech Lead Node.js (H/F)|MyUnisoft|Montigny-le-Bretonneux|2026-11-18
+4495985141|Lead Full-Stack Engineer (NodeJS) - Lisbon or Berlin Based|1GLOBAL|Berlin|2026-11-30
+4491926438|Technical Lead / Senior Full Stack Engineer|Capitole|Madrid|2026-11-20
+4487911428|Tech Lead - TypeScript (w/m/d)|PwC Deutschland|Berlin|2026-12-01
+4494876718|Tech Lead Full Stack Node.js / TypeScript / Vue.js (H/F)|ISAGRI|Paris|2026-12-01
+4490690387|Tech lead FrontEnd (Angular) - Montpellier|Capgemini|Montpellier|2026-11-16
+4494116564|Software Engineering Tech Lead|Techbridge|Greece|2026-11-24
+4430220446|Lead Développeur Node/React - F/H|Niji|Issy-les-Moulineaux|2026-11-23
+4495476765|Tech Lead Full Stack Node.js / TypeScript / Vue.js H/F — Bobbee|EIC|Paris|2026-12-03
+4489937050|Lead Backend Engineer / Tech Evangelist|Q-tech|Barcelona|2026-11-11
+4480340752|Lead Software Engineer, Outbound Capabilities|Aircall|Madrid|2026-11-28
+4482092327|Lead Developer Web React / Next.js et IA (F/H)|Cabinet EKINOX|Boulogne-Billancourt|2026-11-12
+4486367070|Lead Engineer Front-End|Quadient|Paris|2026-11-25
+4489640040|Lead Frontend Developer (m/w/d)|Planon|Bremen|2026-12-02
+4467510435|Retail & E-Commerce - Frontend Tech Lead|Devoteam|Porto|2026-11-20
+4491592241|Team Lead Typescript|Coolblue|Rotterdam|2026-11-17
+4490434511|Tech Lead / Senior Software Engineer – React + Node - 100% remoto|Decskill España|Spain|2026-11-17
+4496772820|Lead Front End Developer - Angular (H/F)|OPEN|Villeurbanne|2026-12-01
+4494331745|Lead React Native Engineer|Patrianna|Bulgaria|2026-11-24
+4492891181|Lead Developer Full Stack|Roundtable|Paris|2026-11-21
+4489623948|Lead Frontend Developer|Planon|Nijmegen|2026-12-02
+4457917598|Tech Lead fullstack F/H|VISEO|Grenoble|2026-11-21
+4493616776|Software Development Team Lead (React / Node.js)|iTechScope|Athens|2026-11-23
+4491919634|Full Stack Tech Lead (Node.js / Angular) - 100% Remote within Spain|Dimática|Spain|2026-11-20
+4495815699|Lead Front-End Engineer|Nuitée|Spain|2026-11-27
+4487725454|Senior Software Engineer / Tech Lead|FlowTribe.io|Antwerp|2026-11-05
+4436811906|CDI - Tech Lead Back-end API (H/F)|Hermès|Pantin|2026-11-13
+4481658930|Lead Tech Node.js / TypeScript – Knowledge Graph Senior F/H|ABGi France|Ronchin|2026-11-13
+4440028361|Technical Lead - Fullstack JS/TS|lemlist|Paris|2026-11-19
+4472769398|Lead Front-end Developer|iO|Eindhoven|2026-12-02
+4494863536|Lead Node.js Developer (with Bulgarian)|LeverX|Sofia|2026-12-01
+4486239593|Senior NodeJS Developer (TechLead)|DGITSHU|Budapest|2026-11-06
+4495189695|Tech Lead Fullstack Typescript|INFOGENE|Île-de-France|2026-12-02
+4489915665|Lead Node.js Developer|Mito Group|Budapest|2026-11-11
+4484182274|Lead Software Engineer|Incision|Amsterdam|2026-11-19
+4485331932|Senior Front End Engineer - Tax Technology Consulting|Deloitte|Greece|2026-11-26
+4495864332|FrontEnd Developer Senior|Weecover|Barcelona|2026-11-27
+4496902464|Lead Fullstack Engineer (Typescript/Node.js) with German|Blexity|Hofheim am Taunus|2026-12-02
+4497076085|Lead Engineer (React/Node): DeliveryTech, Paphos/Cyprus|Vecta|Paphos|2026-12-01
+4493413091|Lead Développeur Backend Node.js / NestJS – Microservices (H/F)|CITECH|Évry|2026-11-25
+4496627471|Senior Fullstack Developer & Tech Lead till RiseRank|RiseRank AB|Stockholm|2026-12-01
+4495043520|Lead Software Engineer|LSEG|Bucharest|2026-11-26
+4484690553|Lead AI Developer / Tech Lead Fullstack (H/F)|neorise|Greater Paris|2026-11-03
+4493269319|Frontend Team Lead Developer (m/z)|CSOB|Prague|2026-11-21
+4492016629|Tech Lead (Full-Stack) for District Team|Danske Bank|Copenhagen|2026-11-18
+4465017853|Tech Lead Full Stack Web/AI Solutions|Sogeti|Blagnac|2026-11-12
+4486869034|Lead Software Engineer (m/w/d)|Aufinity|Cologne|2026-11-27
+4492047293|Lead Frontend Engineer|Nordea|Helsinki|2026-11-18

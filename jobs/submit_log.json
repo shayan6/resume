@@ -1,0 +1,450 @@
+[
+ {
+  "rank": 1,
+  "co": "Glia",
+  "title": "Senior Software Engineer - Conversational AI",
+  "status": "Submitted",
+  "when": "2026-12-03 17:50",
+  "notes": "Comp 60-70K EUR; Bedrock AgentCore: not used yet; agent SDKs: none in production, uses Copilot + Claude daily; 13-21 EET hours: Yes"
+ },
+ {
+  "rank": 35,
+  "co": "Restream",
+  "title": "Software Engineer - Frontend - Studio Team",
+  "status": "Submitted",
+  "when": "2026-12-03 15:41 UTC",
+  "notes": "Location Tallinn; heard via LinkedIn; short note as approved"
+ },
+ {
+  "rank": 4,
+  "co": "Trading 212",
+  "title": "Senior Backend Engineer",
+  "status": "Submitted",
+  "when": "2026-12-03 15:41 UTC",
+  "notes": "Based in listed countries: None of the above; right to work there: None of the above; 2-year data retention left unticked"
+ },
+ {
+  "rank": 5,
+  "co": "Maze",
+  "title": "Senior Full Stack Product Engineer (TypeScript)",
+  "status": "Submitted",
+  "when": "2026-12-03 15:44 UTC",
+  "notes": "Based in: Other; would be based in: Other; sponsorship: No; US state N/A; pronouns field (required): Prefer not to say; AI tools: Copilot + Claude"
+ },
+ {
+  "rank": 6,
+  "co": "Ashby",
+  "title": "Staff Platform Engineer - EU",
+  "status": "Submitted",
+  "when": "2026-12-04 06:32 UTC",
+  "notes": "EMEA: Yes Tallinn; city Tallinn; sponsorship No; self-rating 3; wallet abstraction essay (approved draft, bracket removed)"
+ },
+ {
+  "rank": 21,
+  "co": "Ashby",
+  "title": "Senior Software Engineer, Product Engineering - EU",
+  "status": "Blocked",
+  "when": "2026-12-04 06:34 UTC",
+  "notes": "Ashby says application limit reached for this job; not submitted"
+ },
+ {
+  "rank": 9,
+  "co": "3Y Health",
+  "title": "Senior Software Engineer",
+  "status": "Submitted",
+  "when": "2026-12-04 06:35 UTC",
+  "notes": "AI tools Copilot+Claude; 75-100% hands-on; harness: use assistants, not configured; no public project (private); TEZ portal; no production LLM agents; 6,000-7,000 USD/month"
+ },
+ {
+  "rank": 29,
+  "co": "3Y Health",
+  "title": "Founding Engineer",
+  "status": "Submitted",
+  "when": "2026-12-04 06:37 UTC",
+  "notes": "Same answers as 3Y Health Senior"
+ },
+ {
+  "rank": 14,
+  "co": "Glia",
+  "title": "Senior Software Engineer, Sudo",
+  "status": "Submitted",
+  "when": "2026-12-04 06:39 UTC",
+  "notes": "Based in Poland: No; Poland work auth: not currently authorized; PLN 21-25K/month B2B, based in Tallinn; Folio3 leadership bullets"
+ },
+ {
+  "rank": 32,
+  "co": "5Blue Software",
+  "title": "Senior Full Stack Engineer",
+  "status": "Waiting on you",
+  "when": "2026-12-04 06:39 UTC",
+  "notes": "Form asks: do you speak Ukrainian, years with Python, years with LLMs/Azure OpenAI - need your answers"
+ },
+ {
+  "rank": 55,
+  "co": "Chainlink Labs",
+  "title": "Senior Software Engineer CCIP",
+  "status": "Skipped",
+  "when": "2026-12-04 06:40 UTC",
+  "notes": "Requires legal residence + work authorization in an advertised location (Estonia not listed)"
+ },
+ {
+  "rank": 2,
+  "co": "Acoru",
+  "title": "Senior Backend Engineer",
+  "status": "Submitted",
+  "when": "2026-12-04 06:43 UTC",
+  "notes": "LinkedIn Easy Apply with your saved LinkedIn resume (ShayanShaikhResume.pdf); backend years 7; NestJS: No; Kafka/Redis/K8s: Yes; based in Spain with permit: No; unticked follow company"
+ },
+ {
+  "rank": 8,
+  "co": "Treatwell",
+  "title": "Senior Full Stack Engineer (React)",
+  "status": "Submitted",
+  "when": "2026-12-04 06:46 UTC",
+  "notes": "Easy Apply, saved LinkedIn resume; salon question answered; salary 65000 EUR; right to work (Spain/NL): No; based in Spain/NL: No; React: Yes; accepted privacy notice"
+ },
+ {
+  "rank": 11,
+  "co": "Playson",
+  "title": "Senior Backend Engineer (Boosters)",
+  "status": "Submitted",
+  "when": "2026-12-04 06:49 UTC",
+  "notes": "Ashby; high-load answer without inventing RPS; iGaming Yes (Coolbet); CET+-2 Yes; EUR 60-70K; proficient: AWS, K8s, Kafka (not Terraform)"
+ },
+ {
+  "rank": 19,
+  "co": "Triptease",
+  "title": "Senior Software Engineer",
+  "status": "Skipped",
+  "when": "2026-12-04 06:50 UTC",
+  "notes": "Requires living + right to work in Spain/Portugal/UK; also asks pair-programming/TDD/coding-agent specifics I can't answer for you"
+ },
+ {
+  "rank": 37,
+  "co": "Kake",
+  "title": "Senior Full Stack Engineer (Node/React) - Remote",
+  "status": "Submitted",
+  "when": "2026-12-04 07:00 UTC",
+  "notes": "kake.co form; location Estonia; React Expert (5+ yrs); Node Strong; fullstack Very comfortable; tailored CV attached"
+ },
+ {
+  "rank": 34,
+  "co": "Sustaind",
+  "title": "Senior Product Engineer",
+  "status": "Skipped",
+  "when": "2026-12-04 07:01 UTC",
+  "notes": "German-language form asking for a German work permit (you have Estonian authorization only)"
+ },
+ {
+  "rank": 39,
+  "co": "Spetsy Marketing",
+  "title": "Full Stack Engineer",
+  "status": "Skipped",
+  "when": "2026-12-04 07:03 UTC",
+  "notes": "Posting closed (no longer accepting applications)"
+ },
+ {
+  "rank": 16,
+  "co": "Imaginary Cloud",
+  "title": "Senior Fullstack Developer (React.js, Angular.js, Node.js)",
+  "status": "Skipped",
+  "when": "2026-12-04 07:03 UTC",
+  "notes": "Must live in Portugal or be legally able to live/work there; salary band EUR 35-54K is below your range"
+ },
+ {
+  "rank": 42,
+  "co": "Neutreeno",
+  "title": "Senior Full Stack Software Engineer",
+  "status": "Submitted",
+  "when": "2026-12-04 07:04 UTC",
+  "notes": "Easy Apply; UK work auth: No; fully remote international arrangement; sponsorship: No (remote from Estonia); based Tallinn; start 4 Jan 2027"
+ },
+ {
+  "rank": 43,
+  "co": "Upvest",
+  "title": "Senior Fullstack Engineer (f/m/d)",
+  "status": "Submitted",
+  "when": "2026-12-04 07:06 UTC",
+  "notes": "Ashby; salary 65000 EUR; start after 1-month notice; tailored CV"
+ },
+ {
+  "rank": 50,
+  "co": "Upvest",
+  "title": "Senior Software Engineer (f/m/d)",
+  "status": "Submitted",
+  "when": "2026-12-04 07:08 UTC",
+  "notes": "Ashby; salary 65000 EUR; start after 1-month notice; tailored CV"
+ },
+ {
+  "rank": 44,
+  "co": "n8n",
+  "title": "Senior Product Engineer (TS/NodeJS/Vue)",
+  "status": "Submitted",
+  "when": "2026-12-04 07:11 UTC",
+  "notes": "Ashby; Estonia location (right to work there); EUR 65K base; JS/TS daily; Node daily; Vue used in production (not primary); n8n: discovering automation tools; Techify as startup; Coolbet scale answer"
+ },
+ {
+  "rank": 75,
+  "co": "n8n",
+  "title": "Staff Platform Engineer, Agentic Engineering",
+  "status": "Skipped",
+  "when": "2026-12-04 07:12 UTC",
+  "notes": "Role centres on building agentic/autonomous coding workflows; honest answers would be 'none' on 6+ required questions, and it asks years working remotely (unknown). Say if you want it sent anyway"
+ },
+ {
+  "rank": 45,
+  "co": "Sony Music Entertainment",
+  "title": "Senior Software Engineer",
+  "status": "Submitted",
+  "when": "2026-12-04 07:17 UTC",
+  "notes": "Greenhouse; Tallinn; notice 1 month; GBP 52-60K (= EUR 60-70K); sponsorship No; diversity questions: I don't wish to answer; consent ticked"
+ },
+ {
+  "rank": 46,
+  "co": "Monese",
+  "title": "Backend Engineer",
+  "status": "Submitted",
+  "when": "2026-12-04 07:27 UTC",
+  "notes": "Teamtailor; said no commercial Java/Spring Boot (Node/TS instead); Coolbet + TEZ payments experience; Tallinn; 1-month notice; EUR 60-70K"
+ },
+ {
+  "rank": 27,
+  "co": "Scoro",
+  "title": "Senior Back-End Software Engineer",
+  "status": "Needs your email click",
+  "when": "2026-12-04 07:33 UTC",
+  "notes": "Form submitted; Scoro emailed a verification link to shayanshaikh996@gmail.com - click it to complete. Based in Estonia: Yes; PHP: Yes (Techify, TEZ); JS/TS regular; EUR 5,000-5,800/month"
+ },
+ {
+  "rank": 52,
+  "co": "Scoro",
+  "title": "Back-End Software Engineer",
+  "status": "Already applied",
+  "when": "2026-12-04 07:36 UTC",
+  "notes": "Scoro's site says you already applied for this job (likely tied to the pending email verification for the other Scoro role)"
+ },
+ {
+  "rank": 23,
+  "co": "Parim Workforce Software",
+  "title": "Senior Full-Stack Engineer (Front-End Heavy)",
+  "status": "Waiting on you",
+  "when": "2026-12-04 07:36 UTC",
+  "notes": "Parim asks 3 free-text questions: a feature where you helped decide what to build; an interface you improved without complete designs; one example of AI (Copilot/Claude) improving your workflow and how you verified its output"
+ },
+ {
+  "rank": 33,
+  "co": "Bolt",
+  "title": "Senior Backend Engineer",
+  "status": "Submitted",
+  "when": "2026-12-04 07:43 UTC",
+  "notes": "Bolt careers (Ashby). Hybrid 3 days/week Yes; permit not tied to employer; 1 month notice"
+ },
+ {
+  "rank": 28,
+  "co": "Bolt",
+  "title": "Staff Software Engineer, Fintech",
+  "status": "Blocked",
+  "when": "2026-12-04 07:45 UTC",
+  "notes": "Bolt allows 2 applications per 60 days; the form said the limit is reached (another Bolt application already counts)"
+ },
+ {
+  "rank": 3,
+  "co": "Wise",
+  "title": "Senior Software Engineer - Fincrime Reporting",
+  "status": "Submitted",
+  "when": "2026-12-07 08:26 UTC",
+  "notes": "Applied by you via Wise careers (SmartRecruiters), new-template CV"
+ },
+ {
+  "rank": 12,
+  "co": "Wise",
+  "title": "Senior Full Stack Developer",
+  "status": "Submitted",
+  "when": "2026-12-07 08:38 UTC",
+  "notes": "Wise careers (SmartRecruiters), compact new-template CV; permanent residency, office regularly Yes, salary band Yes, Wise customer Yes, demographics prefer not to answer"
+ },
+ {
+  "rank": 7,
+  "co": "Kevel",
+  "title": "Senior Fullstack Engineer",
+  "status": "Skipped",
+  "when": "2026-12-07 08:38 UTC",
+  "notes": "Kevel posting lists UK, Spain, Portugal, Denmark, Hungary, Germany only; each requires legal right to work in that country"
+ },
+ {
+  "rank": 17,
+  "co": "Ciklum",
+  "title": "Senior Full Stack Engineer",
+  "status": "Skipped",
+  "when": "2026-12-07 08:49 UTC",
+  "notes": "Ciklum role is a full-time hire in Bulgaria (no Estonia)"
+ },
+ {
+  "rank": 22,
+  "co": "Kuehne+Nagel",
+  "title": "Senior Software Developer",
+  "status": "Waiting on you",
+  "when": "2026-12-07 08:49 UTC",
+  "notes": "K+N form requires street address and postal code"
+ },
+ {
+  "rank": 24,
+  "co": "Deel",
+  "title": "Senior Full Stack Engineer - EMEA",
+  "status": "Already applied",
+  "when": "2026-12-07 08:55 UTC",
+  "notes": "Deel: you already applied for this job with this email"
+ },
+ {
+  "rank": 22,
+  "co": "Kuehne+Nagel",
+  "title": "Senior Software Developer",
+  "status": "Submitted",
+  "when": "2026-12-07 08:59 UTC",
+  "notes": "K+N careers; address Kotka 2 Kristiine 11315; right to work Yes; start after 1-month notice; EUR 60-70K; marketing consent declined"
+ },
+ {
+  "rank": 51,
+  "co": "Luminor Group",
+  "title": "Senior Engineer (Data Platform)",
+  "status": "Submitted",
+  "when": "2026-12-07 09:02 UTC",
+  "notes": "Luminor Teamtailor; EU right to work Yes; never worked at Luminor; via LinkedIn"
+ },
+ {
+  "rank": 53,
+  "co": "SISU GROUP",
+  "title": "Software Engineer",
+  "status": "Already applied",
+  "when": "2026-12-07 09:06 UTC",
+  "notes": "SISU Teamtailor shows: You already applied for this job"
+ },
+ {
+  "rank": 54,
+  "co": "Checkout.com",
+  "title": "Senior Engineer I, Payments Engineering",
+  "status": "Submitted",
+  "when": "2026-12-07 09:08 UTC",
+  "notes": "Checkout.com Ashby; hybrid 3 days Yes; authorised Yes; EUR 60-70K; 1 month notice; demographics prefer not"
+ },
+ {
+  "rank": 56,
+  "co": "Netflix",
+  "title": "Full Stack Software Engineer (4/5), Avatar Engineering - 24-month fixed term",
+  "status": "Submitted",
+  "when": "2026-12-07 09:16 UTC",
+  "notes": "Netflix Eightfold; second click showed 'You have already applied to this position' (first submit went through or earlier application)"
+ },
+ {
+  "rank": 66,
+  "co": "Canonical",
+  "title": "Senior Software Engineer - Digital Workplace",
+  "status": "Waiting on you",
+  "when": "2026-12-07 09:17 UTC",
+  "notes": "Canonical Greenhouse form: 6 experience essays, school grades, no-AI pledge - must be your own words"
+ },
+ {
+  "rank": 83,
+  "co": "Canonical",
+  "title": "Senior Software Engineer - MAAS",
+  "status": "Waiting on you",
+  "when": "2026-12-07 09:17 UTC",
+  "notes": "Canonical (same form as Digital Workplace)"
+ },
+ {
+  "rank": 85,
+  "co": "Veriff",
+  "title": "Senior Software Engineer",
+  "status": "Submitted",
+  "when": "2026-12-07 09:20 UTC",
+  "notes": "Veriff Greenhouse; project = approved wallet story; EUR 60-70K; no sponsorship; privacy consent"
+ },
+ {
+  "rank": 94,
+  "co": "Wolt",
+  "title": "FullStack Engineer",
+  "status": "Submitted",
+  "when": "2026-12-07 09:24 UTC",
+  "notes": "Wolt LinkedIn Easy Apply; LinkedIn-saved resume (12/4 ShayanShaikhResume.pdf); located Tallinn Yes; 4 yrs TS+React; gender not disclosed"
+ },
+ {
+  "rank": 79,
+  "co": "Microsoft",
+  "title": "Senior Software Engineer - Data Platform",
+  "status": "Waiting on you",
+  "when": "2026-12-07 09:24 UTC",
+  "notes": "Microsoft applies via careers.microsoft.com and needs a Microsoft account sign-in"
+ },
+ {
+  "rank": 73,
+  "co": "Remobi",
+  "title": "Senior Web Application Architect",
+  "status": "Submitted",
+  "when": "2026-12-07 09:25 UTC",
+  "notes": "Remobi LinkedIn Easy Apply; LinkedIn-saved resume; prefilled answers architecture 6 yrs, web dev 5 yrs"
+ },
+ {
+  "rank": 26,
+  "co": "PLACED",
+  "title": "Senior Fullstack Engineer (m/w/d)",
+  "status": "Skipped",
+  "when": "2026-12-07 09:25 UTC",
+  "notes": "Posting tied to a country other than Estonia (Germany/Portugal/Spain/Italy/Denmark); likely needs local work authorization"
+ },
+ {
+  "rank": 41,
+  "co": "Lively, Inc.",
+  "title": "Sr. Software Engineer (Backend) - Portugal",
+  "status": "Skipped",
+  "when": "2026-12-07 09:25 UTC",
+  "notes": "Posting tied to a country other than Estonia (Germany/Portugal/Spain/Italy/Denmark); likely needs local work authorization"
+ },
+ {
+  "rank": 58,
+  "co": "Heritage Holdings",
+  "title": "Senior Software Engineer",
+  "status": "Skipped",
+  "when": "2026-12-07 09:25 UTC",
+  "notes": "Posting tied to a country other than Estonia (Germany/Portugal/Spain/Italy/Denmark); likely needs local work authorization"
+ },
+ {
+  "rank": 60,
+  "co": "MaxIT Consulting",
+  "title": "Senior Payments Engineer - Ledger & Backend Systems (Fintech)",
+  "status": "Skipped",
+  "when": "2026-12-07 09:25 UTC",
+  "notes": "Posting tied to a country other than Estonia (Germany/Portugal/Spain/Italy/Denmark); likely needs local work authorization"
+ },
+ {
+  "rank": 62,
+  "co": "ai.esra",
+  "title": "Senior Full-Stack Developer (Rif. 2025-116)",
+  "status": "Skipped",
+  "when": "2026-12-07 09:25 UTC",
+  "notes": "Posting tied to a country other than Estonia (Germany/Portugal/Spain/Italy/Denmark); likely needs local work authorization"
+ },
+ {
+  "rank": 68,
+  "co": "Modulos",
+  "title": "Senior AI Product Engineer (Backend/Fullstack)",
+  "status": "Skipped",
+  "when": "2026-12-07 09:25 UTC",
+  "notes": "Posting tied to a country other than Estonia (Germany/Portugal/Spain/Italy/Denmark); likely needs local work authorization"
+ },
+ {
+  "rank": 23,
+  "co": "Parim Workforce Software",
+  "title": "Senior Full-Stack Engineer (Front-End Heavy)",
+  "status": "Submitted",
+  "when": "2026-12-09 10:23 UTC",
+  "notes": "Parim Teamtailor; your 3 answers; 7 yrs front-end; Estonia hybrid Yes; right to work Yes. Page then showed 'You already applied for this job'"
+ },
+ {
+  "rank": 32,
+  "co": "5Blue Software",
+  "title": "Senior Full Stack Engineer",
+  "status": "Closed",
+  "when": "2026-12-09 10:24 UTC",
+  "notes": "5Blue Senior Full Stack posting removed (404); board now lists only BDM and QA roles"
+ }
+]

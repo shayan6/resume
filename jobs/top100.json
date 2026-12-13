@@ -1,0 +1,3530 @@
+[
+ {
+  "id": "4472955260",
+  "title": "Senior Software Engineer - Conversational AI",
+  "co": "Glia",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-11-06",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/glia/64e76f17-1ece-442d-8ce6-a1d68e5f4dd4/application",
+  "li": "https://www.linkedin.com/jobs/view/4472955260",
+  "base": 80,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "Kafka",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Python",
+   "Ruby",
+   "Elixir",
+   "Terraform",
+   "Datadog/Grafana",
+   "DynamoDB"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 90,
+  "rank": 1,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Kafka; fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4494698061",
+  "title": "Senior Backend Engineer",
+  "co": "Acoru",
+  "loc": "Spain (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4494698061",
+  "li": "https://www.linkedin.com/jobs/view/4494698061",
+  "base": 77,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "SQL",
+   "Redis",
+   "Kafka",
+   "Elasticsearch",
+   "Docker",
+   "Kubernetes",
+   "REST APIs",
+   "Microservices",
+   "Event-driven",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech",
+   "transactions",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "Jest/Cypress/Playwright",
+   "gRPC",
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "Likely - Spain HQ, team across Europe",
+  "src": "LinkedIn",
+  "score": 84,
+  "rank": 2,
+  "why": "Stack overlap: TypeScript, Node.js, SQL, Redis, Kafka, Elasticsearch; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years."
+ },
+ {
+  "id": "4429320494",
+  "title": "Senior Software Engineer - Fincrime Reporting",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-17",
+  "sal": "",
+  "apply": "https://wise.jobs/job/senior-software-engineer-fincrime-reporting-in-tallinn-jid-3660",
+  "li": "https://www.linkedin.com/jobs/view/4429320494",
+  "base": 73,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "React",
+   "SQL",
+   "Kafka",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "Next.js"
+  ],
+  "dm": [
+   "payments",
+   "transactions",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "Go",
+   "C#/.NET",
+   "Python"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 83,
+  "rank": 3,
+  "why": "Stack overlap: TypeScript, React, SQL, Kafka, Docker, Kubernetes; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4493853247",
+  "title": "Senior Backend Engineer",
+  "co": "Trading 212",
+  "loc": "Germany / Spain / Poland (Remote, country-based)",
+  "wm": "Remote",
+  "date": "2026-11-27",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/trading212/7f9383e0-ef53-4bf0-9e36-4a724f7e02e6/application",
+  "li": "https://www.linkedin.com/jobs/view/4493853247",
+  "base": 77,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "Kafka",
+   "Elasticsearch",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "Microservices"
+  ],
+  "dm": [
+   "transactions",
+   "trading/crypto"
+  ],
+  "gaps": [
+   "Java",
+   "Go",
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 81,
+  "rank": 4,
+  "why": "Stack overlap: TypeScript, Node.js, SQL, PostgreSQL, Redis, Kafka; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4406417695",
+  "title": "Senior Full Stack Product Engineer (TypeScript)",
+  "co": "Maze",
+  "loc": "European Union (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-03",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/mazedesign/691d243c-5da9-4afe-b6dc-52794e4e0de1",
+  "li": "https://www.linkedin.com/jobs/view/4406417695",
+  "base": 72,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "Kubernetes",
+   "AWS",
+   "GraphQL",
+   "REST APIs",
+   "Next.js"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [],
+  "flags": "",
+  "el": "Likely - remote EU",
+  "src": "LinkedIn",
+  "score": 79,
+  "rank": 5,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Kubernetes; fintech background (Coolbet, TEZ); senior level fits 7+ years."
+ },
+ {
+  "id": "4403606801",
+  "title": "Staff Platform Engineer - EU",
+  "co": "Ashby",
+  "loc": "Estonia",
+  "wm": "Remote",
+  "date": "2026-11-23",
+  "sal": "EUR 154K-250K/yr",
+  "apply": "https://jobs.ashbyhq.com/ashby/fa001346-ea81-41b2-bfbe-2271d3faac1a/application",
+  "li": "https://www.linkedin.com/jobs/view/4403606801",
+  "base": 69,
+  "v": "LEAD",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "Kubernetes",
+   "AWS",
+   "GraphQL",
+   "REST APIs",
+   "Event-driven",
+   "CI/CD"
+  ],
+  "dm": [
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Ruby",
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 79,
+  "rank": 6,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Redis; seniority: led a 5-engineer team at Folio3; you can take it from Estonia."
+ },
+ {
+  "id": "IND:aagt8xgjmq79",
+  "title": "Senior Fullstack Engineer",
+  "co": "Kevel",
+  "loc": "Remote (UK, PT, ES, DE, HU or other EU)",
+  "wm": "Remote",
+  "date": "2026-11-11",
+  "sal": "",
+  "apply": "https://to.indeed.com/aagt8xgjmq79",
+  "li": "https://to.indeed.com/aagt8xgjmq79",
+  "base": 68,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "REST APIs",
+   "CI/CD"
+  ],
+  "dm": [
+   "transactions"
+  ],
+  "gaps": [
+   "Clojure/JVM",
+   "GCP",
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "Yes - remote EU",
+  "src": "Indeed",
+  "score": 78,
+  "rank": 7,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, Docker, Kubernetes; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4482710293",
+  "title": "Senior Full Stack Engineer (React)",
+  "co": "Treatwell",
+  "loc": "Spain (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-19",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4482710293",
+  "li": "https://www.linkedin.com/jobs/view/4482710293",
+  "base": 73,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Kubernetes",
+   "AWS",
+   "Event-driven",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "Jest/Cypress/Playwright",
+   "Datadog/Grafana",
+   "RabbitMQ"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 77,
+  "rank": 8,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Kubernetes; fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years."
+ },
+ {
+  "id": "4495215368",
+  "title": "Senior Software Engineer",
+  "co": "3Y Health",
+  "loc": "Estonia",
+  "wm": "On-site / not stated",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582/application",
+  "li": "https://www.linkedin.com/jobs/view/4495215368",
+  "base": 67,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "AWS",
+   "GraphQL",
+   "REST APIs",
+   "Next.js"
+  ],
+  "dm": [
+   "payments"
+  ],
+  "gaps": [
+   "Kotlin",
+   "Python",
+   "Terraform",
+   "gRPC",
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 77,
+  "rank": 9,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4490470129",
+  "title": "Sr Fullstack Javascript Developer",
+  "co": "Collectivus Holdings",
+  "loc": "Worldwide (Remote; listed US)",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "",
+  "apply": "https://secure7.saashr.com/ta/6207834.careers",
+  "li": "https://www.linkedin.com/jobs/view/4490470129",
+  "base": 67,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "Docker",
+   "AWS",
+   "REST APIs",
+   "Event-driven",
+   "Next.js",
+   "CI/CD"
+  ],
+  "dm": [
+   "trading/crypto"
+  ],
+  "gaps": [
+   "GCP",
+   "Azure"
+  ],
+  "flags": "",
+  "el": "Yes - worldwide",
+  "src": "LinkedIn",
+  "score": 77,
+  "rank": 10,
+  "why": "Stack overlap: TypeScript, Node.js, SQL, PostgreSQL, Docker, AWS; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4440839109",
+  "title": "Senior Backend Engineer (Boosters)",
+  "co": "Playson",
+  "loc": "Remote (EU)",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4440839109",
+  "li": "https://www.linkedin.com/jobs/view/4440839109",
+  "base": 66,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "SQL",
+   "PostgreSQL",
+   "Kafka",
+   "Kubernetes",
+   "AWS",
+   "Microservices",
+   "MongoDB"
+  ],
+  "dm": [
+   "iGaming"
+  ],
+  "gaps": [
+   "Java",
+   "Go",
+   "C#/.NET",
+   "GCP",
+   "Azure",
+   "gRPC",
+   "DynamoDB",
+   "RabbitMQ"
+  ],
+  "flags": "",
+  "el": "Yes - remote EU",
+  "src": "LinkedIn",
+  "score": 76,
+  "rank": 11,
+  "why": "Stack overlap: TypeScript, Node.js, SQL, PostgreSQL, Kafka, Kubernetes; iGaming domain match (bonus, wagering, wallets); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4460495365",
+  "title": "Senior Full Stack Developer",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-27",
+  "sal": "",
+  "apply": "https://wise.jobs/job/senior-full-stack-developer-in-tallinn-jid-4101",
+  "li": "https://www.linkedin.com/jobs/view/4460495365",
+  "base": 65,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "React",
+   "JavaScript",
+   "SQL",
+   "CI/CD"
+  ],
+  "dm": [
+   "payments",
+   "transactions",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "TDD"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 75,
+  "rank": 12,
+  "why": "Stack overlap: TypeScript, React, SQL; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4487902053",
+  "title": "Software Engineer - Fincrime Reporting",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-30",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4487902053",
+  "li": "https://www.linkedin.com/jobs/view/4487902053",
+  "base": 65,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "React",
+   "SQL",
+   "Kafka",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "Next.js"
+  ],
+  "dm": [
+   "payments",
+   "transactions",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "Go",
+   "C#/.NET",
+   "Python"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 75,
+  "rank": 13,
+  "why": "Stack overlap: TypeScript, React, SQL, Kafka, Docker, Kubernetes; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); you can take it from Estonia."
+ },
+ {
+  "id": "4485001615",
+  "title": "Senior Software Engineer, Sudo",
+  "co": "Glia",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/glia/e7b44bbf-fef4-4a6f-a445-4e7a85218c93/application",
+  "li": "https://www.linkedin.com/jobs/view/4485001615",
+  "base": 64,
+  "v": "FS",
+  "m": [
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "Kafka",
+   "Docker",
+   "AWS",
+   "Event-driven",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "Go",
+   "Rust",
+   "Ruby",
+   "Elixir",
+   "Datadog/Grafana",
+   "DynamoDB"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 74,
+  "rank": 14,
+  "why": "Stack overlap: Node.js, React, SQL, PostgreSQL, Kafka, Docker; fintech background (Coolbet, TEZ); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4486066620",
+  "title": "Engineering Lead - Fincrime",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4486066620",
+  "li": "https://www.linkedin.com/jobs/view/4486066620",
+  "base": 64,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "React",
+   "Kubernetes",
+   "AWS",
+   "Microservices"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "transactions",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 74,
+  "rank": 15,
+  "why": "Stack overlap: TypeScript, React, Kubernetes, AWS, Microservices; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); seniority: led a 5-engineer team at Folio3; you can take it from Estonia."
+ },
+ {
+  "id": "4496969641",
+  "title": "Senior Fullstack Developer (React.js, Angular.js, Node.js)",
+  "co": "Imaginary Cloud",
+  "loc": "Portugal (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-03",
+  "sal": "EUR 35.3K-54.4K/yr",
+  "apply": "https://teamtailor.imaginarycloud.com/jobs/8831657-senior-fullstack-developer-i-e-react-js-nbsp-angular-js-nod",
+  "li": "https://www.linkedin.com/jobs/view/4496969641",
+  "base": 70,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "Docker",
+   "MongoDB"
+  ],
+  "dm": [],
+  "gaps": [
+   "C#/.NET",
+   "Ruby",
+   "Angular"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 74,
+  "rank": 16,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Redis; senior level fits 7+ years."
+ },
+ {
+  "id": "4470447914",
+  "title": "Senior Full Stack Engineer",
+  "co": "Ciklum",
+  "loc": "Bulgaria / Czechia / Poland (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "",
+  "apply": "https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/4670",
+  "li": "https://www.linkedin.com/jobs/view/4470447914",
+  "base": 69,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "AWS",
+   "REST APIs",
+   "Microservices",
+   "Event-driven",
+   "CI/CD"
+  ],
+  "dm": [
+   "payments",
+   "fintech"
+  ],
+  "gaps": [
+   "GCP",
+   "Azure"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 73,
+  "rank": 17,
+  "why": "Stack overlap: TypeScript, Node.js, React, AWS, Microservices, Event-driven; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4489036227",
+  "title": "Senior Software Engineer",
+  "co": "Oscar Faye",
+  "loc": "United States (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-12",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4489036227",
+  "li": "https://www.linkedin.com/jobs/view/4489036227",
+  "base": 82,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Docker",
+   "AWS",
+   "Event-driven"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "reconciliation",
+   "ledger"
+  ],
+  "gaps": [
+   "Java",
+   "Kotlin",
+   "Go",
+   "GCP",
+   "Azure",
+   "DynamoDB"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 72,
+  "rank": 18,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Docker; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4488036211",
+  "title": "Senior Software Engineer",
+  "co": "Triptease",
+  "loc": "Spain or United Kingdom (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-12",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4488036211",
+  "li": "https://www.linkedin.com/jobs/view/4488036211",
+  "base": 68,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "Kubernetes",
+   "REST APIs",
+   "MongoDB",
+   "CI/CD"
+  ],
+  "dm": [
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Go",
+   "Ruby",
+   "GCP"
+  ],
+  "flags": "",
+  "el": "Check - Spain-based remote (UK option needs UK right to work)",
+  "src": "LinkedIn",
+  "score": 72,
+  "rank": 19,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Redis; senior level fits 7+ years."
+ },
+ {
+  "id": "4447131937",
+  "title": "Senior Fullstack Engineer - Customer Risk Assessment",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-15",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4447131937",
+  "li": "https://www.linkedin.com/jobs/view/4447131937",
+  "base": 62,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "React",
+   "JavaScript",
+   "Microservices"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 72,
+  "rank": 20,
+  "why": "Stack overlap: TypeScript, React, Microservices; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4403610719",
+  "title": "Senior Software Engineer, Product Engineering - EU",
+  "co": "Ashby",
+  "loc": "Estonia",
+  "wm": "Remote",
+  "date": "2026-11-23",
+  "sal": "EUR 108K-145K/yr",
+  "apply": "https://jobs.ashbyhq.com/ashby/3b9b0141-86e7-46b2-b6b4-ed039b84cdc4/application",
+  "li": "https://www.linkedin.com/jobs/view/4403610719",
+  "base": 62,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "GraphQL",
+   "REST APIs",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Kotlin"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 72,
+  "rank": 21,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Redis; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4494624432",
+  "title": "Senior Software Developer",
+  "co": "Kuehne+Nagel",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://jobs.kuehne-nagel.com/global/en/job/KUNAGLOBAL19966EXTERNALENGLOBAL/Senior-Software-Developer",
+  "li": "https://www.linkedin.com/jobs/view/4494624432",
+  "base": 62,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "React",
+   "JavaScript",
+   "SQL",
+   "Kafka",
+   "Docker",
+   "AWS",
+   "REST APIs",
+   "Microservices",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Java",
+   "Angular",
+   "RabbitMQ"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 72,
+  "rank": 22,
+  "why": "Stack overlap: TypeScript, React, SQL, Kafka, Docker, AWS; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4494968193",
+  "title": "Senior Full-Stack Engineer (Front-End Heavy)",
+  "co": "Parim Workforce Software",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://jobs.parim.co/jobs/8779988-senior-full-stack-engineer-front-end-heavy",
+  "li": "https://www.linkedin.com/jobs/view/4494968193",
+  "base": 62,
+  "v": "FE",
+  "m": [
+   "TypeScript",
+   "React",
+   "JavaScript",
+   "SQL",
+   "Redis",
+   "GraphQL",
+   "REST APIs",
+   "Next.js",
+   "CI/CD"
+  ],
+  "dm": [
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Go"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 72,
+  "rank": 23,
+  "why": "Stack overlap: TypeScript, React, SQL, Redis, GraphQL, Next.js; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4485526038",
+  "title": "Senior Full Stack Engineer - EMEA",
+  "co": "Deel",
+  "loc": "Estonia",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "USD 60K-100K/yr",
+  "apply": "https://www.deel.com/careers/job/?ats_id=1946e291-2f42-4d70-9306-6582f6506b61",
+  "li": "https://www.linkedin.com/jobs/view/4485526038",
+  "base": 61,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "Docker",
+   "Kubernetes",
+   "REST APIs",
+   "Microservices",
+   "Next.js"
+  ],
+  "dm": [],
+  "gaps": [
+   "Jest/Cypress/Playwright"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 71,
+  "rank": 24,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Docker; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4480646532",
+  "title": "Software Engineer (Mid-level), Quantum",
+  "co": "Glia",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-12-02",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4480646532",
+  "li": "https://www.linkedin.com/jobs/view/4480646532",
+  "base": 61,
+  "v": "FS",
+  "m": [
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "Kafka",
+   "Docker",
+   "AWS",
+   "Event-driven",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "Ruby",
+   "Elixir",
+   "Terraform",
+   "TDD",
+   "Datadog/Grafana",
+   "DynamoDB"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 71,
+  "rank": 25,
+  "why": "Stack overlap: Node.js, React, SQL, PostgreSQL, Kafka, Docker; fintech background (Coolbet, TEZ); you can take it from Estonia."
+ },
+ {
+  "id": "4488953539",
+  "title": "Senior Fullstack Engineer (m/w/d)",
+  "co": "PLACED",
+  "loc": "Berlin, Germany",
+  "wm": "On-site / not stated",
+  "date": "2026-11-13",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4488953539",
+  "li": "https://www.linkedin.com/jobs/view/4488953539",
+  "base": 66,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "Docker",
+   "AWS",
+   "REST APIs",
+   "Next.js",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Python",
+   "GCP",
+   "Terraform",
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "Check - listed in Berlin",
+  "src": "LinkedIn",
+  "score": 70,
+  "rank": 26,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Redis; senior level fits 7+ years."
+ },
+ {
+  "id": "4493776454",
+  "title": "Senior Back-End Software Engineer",
+  "co": "Scoro",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-11-23",
+  "sal": "",
+  "apply": "https://careers.scoro.com/jobs/8259608-senior-back-end-software-engineer",
+  "li": "https://www.linkedin.com/jobs/view/4493776454",
+  "base": 60,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "React",
+   "JavaScript",
+   "SQL",
+   "Redis",
+   "Elasticsearch",
+   "GraphQL",
+   "Vue.js",
+   "CI/CD",
+   "PHP"
+  ],
+  "dm": [],
+  "gaps": [
+   "Go",
+   "Angular",
+   "TDD"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 70,
+  "rank": 27,
+  "why": "Stack overlap: TypeScript, React, SQL, Redis, Elasticsearch, GraphQL; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4494019415",
+  "title": "Staff Software Engineer, Fintech",
+  "co": "Bolt",
+  "loc": "Tallinn",
+  "wm": "Hybrid",
+  "date": "2026-11-23",
+  "sal": "",
+  "apply": "https://bolt.eu/en/careers/positions/19a77bb5-2a8f-4ff3-863c-208235eedb08/?tab=apply",
+  "li": "https://www.linkedin.com/jobs/view/4494019415",
+  "base": 60,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "ledger"
+  ],
+  "gaps": [
+   "Java",
+   "Go",
+   "Ruby"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia (hybrid)",
+  "src": "LinkedIn",
+  "score": 70,
+  "rank": 28,
+  "why": "Stack overlap: TypeScript, Node.js, React; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); seniority: led a 5-engineer team at Folio3; you can take it from Estonia."
+ },
+ {
+  "id": "4495218161",
+  "title": "Founding Engineer",
+  "co": "3Y Health",
+  "loc": "Estonia",
+  "wm": "On-site / not stated",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541/application",
+  "li": "https://www.linkedin.com/jobs/view/4495218161",
+  "base": 59,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "AWS",
+   "GraphQL",
+   "REST APIs",
+   "Next.js"
+  ],
+  "dm": [
+   "payments"
+  ],
+  "gaps": [
+   "Kotlin",
+   "Python",
+   "Terraform",
+   "gRPC",
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 69,
+  "rank": 29,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); you can take it from Estonia."
+ },
+ {
+  "id": "4495206648",
+  "title": "Full Stack Engineer",
+  "co": "3Y Health",
+  "loc": "Estonia",
+  "wm": "On-site / not stated",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4495206648",
+  "li": "https://www.linkedin.com/jobs/view/4495206648",
+  "base": 59,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "AWS",
+   "GraphQL",
+   "REST APIs",
+   "Next.js"
+  ],
+  "dm": [
+   "payments"
+  ],
+  "gaps": [
+   "Kotlin",
+   "Python",
+   "Terraform",
+   "gRPC",
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 69,
+  "rank": 30,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); you can take it from Estonia."
+ },
+ {
+  "id": "4495223058",
+  "title": "AI Product Engineer",
+  "co": "3Y Health",
+  "loc": "Estonia",
+  "wm": "On-site / not stated",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4495223058",
+  "li": "https://www.linkedin.com/jobs/view/4495223058",
+  "base": 59,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "AWS",
+   "GraphQL",
+   "REST APIs",
+   "Next.js"
+  ],
+  "dm": [
+   "payments"
+  ],
+  "gaps": [
+   "Kotlin",
+   "Python",
+   "Terraform",
+   "gRPC",
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 69,
+  "rank": 31,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); you can take it from Estonia."
+ },
+ {
+  "id": "4495839302",
+  "title": "Senior Full Stack Engineer",
+  "co": "5Blue Software",
+  "loc": "Estonia",
+  "wm": "Remote",
+  "date": "2026-11-27",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/5bluesoftware/745cc949-625b-4a36-9d9f-e789942c2da2/application",
+  "li": "https://www.linkedin.com/jobs/view/4495839302",
+  "base": 59,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "Docker",
+   "REST APIs",
+   "MongoDB"
+  ],
+  "dm": [
+   "payments"
+  ],
+  "gaps": [
+   "Python",
+   "Angular",
+   "GCP",
+   "Azure",
+   "Terraform",
+   "Jest/Cypress/Playwright"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 69,
+  "rank": 32,
+  "why": "Stack overlap: TypeScript, Node.js, React, Docker, MongoDB; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4439854823",
+  "title": "Senior Backend Engineer",
+  "co": "Bolt",
+  "loc": "Tallinn",
+  "wm": "Hybrid",
+  "date": "2026-11-24",
+  "sal": "",
+  "apply": "https://bolt.eu/en/careers/positions/?ashby_jid=047704b7-a36c-43f1-96b3-75f62d13efe1",
+  "li": "https://www.linkedin.com/jobs/view/4439854823",
+  "base": 58,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "SQL",
+   "AWS",
+   "Microservices"
+  ],
+  "dm": [
+   "fraud/risk"
+  ],
+  "gaps": [
+   "GCP",
+   "Azure"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia (hybrid)",
+  "src": "LinkedIn",
+  "score": 68,
+  "rank": 33,
+  "why": "Stack overlap: TypeScript, Node.js, SQL, AWS, Microservices; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4488960189",
+  "title": "Senior Product Engineer",
+  "co": "Sustaind",
+  "loc": "Germany (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-19",
+  "sal": "EUR 60K-80K/yr",
+  "apply": "https://www.linkedin.com/jobs/view/4488960189",
+  "li": "https://www.linkedin.com/jobs/view/4488960189",
+  "base": 63,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "Kubernetes",
+   "AWS"
+  ],
+  "dm": [],
+  "gaps": [
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 67,
+  "rank": 34,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Redis; senior level fits 7+ years."
+ },
+ {
+  "id": "4454108532",
+  "title": "Software Engineer - Frontend - Studio Team",
+  "co": "Restream",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-20",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/restream/39b6f092-1d83-4db3-bd95-c1618078f934/application",
+  "li": "https://www.linkedin.com/jobs/view/4454108532",
+  "base": 57,
+  "v": "FE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "REST APIs"
+  ],
+  "dm": [],
+  "gaps": [],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 67,
+  "rank": 35,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, Docker, Kubernetes; you can take it from Estonia."
+ },
+ {
+  "id": "4403621477",
+  "title": "Staff Software Engineer, Product Engineering - EU",
+  "co": "Ashby",
+  "loc": "Estonia",
+  "wm": "Remote",
+  "date": "2026-11-22",
+  "sal": "EUR 154K-250K/yr",
+  "apply": "https://www.linkedin.com/jobs/view/4403621477",
+  "li": "https://www.linkedin.com/jobs/view/4403621477",
+  "base": 57,
+  "v": "LEAD",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "GraphQL",
+   "REST APIs",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Kotlin"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 67,
+  "rank": 36,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Redis; seniority: led a 5-engineer team at Folio3; you can take it from Estonia."
+ },
+ {
+  "id": "4483461871",
+  "title": "Senior Full Stack Engineer (Node/React) - Remote",
+  "co": "Kake",
+  "loc": "Remote (global contract, 6-7h US Pacific overlap)",
+  "wm": "Remote",
+  "date": "2026-11-27",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4483461871",
+  "li": "https://www.linkedin.com/jobs/view/4483461871",
+  "base": 57,
+  "v": "FS",
+  "m": [
+   "Node.js",
+   "React",
+   "SQL",
+   "AWS",
+   "GraphQL",
+   "REST APIs",
+   "Event-driven",
+   "MongoDB",
+   "CI/CD"
+  ],
+  "dm": [
+   "payments"
+  ],
+  "gaps": [
+   "GCP",
+   "Azure"
+  ],
+  "flags": "Contract; daily US Pacific overlap",
+  "el": "Yes - global contract (US hours overlap)",
+  "src": "LinkedIn",
+  "score": 67,
+  "rank": 37,
+  "why": "Stack overlap: Node.js, React, SQL, AWS, GraphQL, Event-driven; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4461648950",
+  "title": "Fullstack Engineer",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-28",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4461648950",
+  "li": "https://www.linkedin.com/jobs/view/4461648950",
+  "base": 57,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "React",
+   "JavaScript",
+   "SQL",
+   "CI/CD"
+  ],
+  "dm": [
+   "payments",
+   "transactions",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "TDD"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 67,
+  "rank": 38,
+  "why": "Stack overlap: TypeScript, React, SQL; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); you can take it from Estonia."
+ },
+ {
+  "id": "4495410032",
+  "title": "Full Stack Engineer",
+  "co": "Spetsy Marketing",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-12-02",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4495410032",
+  "li": "https://www.linkedin.com/jobs/view/4495410032",
+  "base": 57,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "Docker",
+   "Kubernetes",
+   "REST APIs",
+   "Next.js",
+   "PHP"
+  ],
+  "dm": [],
+  "gaps": [],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 67,
+  "rank": 39,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Docker; you can take it from Estonia."
+ },
+ {
+  "id": "4406959582",
+  "title": "Sr Software Engineer - Screening Engine",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-12-02",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4406959582",
+  "li": "https://www.linkedin.com/jobs/view/4406959582",
+  "base": 57,
+  "v": "PAY",
+  "m": [
+   "SQL",
+   "PostgreSQL",
+   "Kafka",
+   "REST APIs",
+   "Microservices"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "RabbitMQ"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 67,
+  "rank": 40,
+  "why": "Stack overlap: SQL, PostgreSQL, Kafka, Microservices; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4486510361",
+  "title": "Sr. Software Engineer (Backend) - Portugal",
+  "co": "Lively, Inc.",
+  "loc": "Portugal (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-02",
+  "sal": "",
+  "apply": "https://grnh.se/gij28c4e4us",
+  "li": "https://www.linkedin.com/jobs/view/4486510361",
+  "base": 63,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL"
+  ],
+  "dm": [
+   "transactions"
+  ],
+  "gaps": [],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 67,
+  "rank": 41,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4496792041",
+  "title": "Senior Full Stack Software Engineer",
+  "co": "Neutreeno",
+  "loc": "Cambridge, UK (Hybrid)",
+  "wm": "Hybrid",
+  "date": "2026-11-12",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4496792041",
+  "li": "https://www.linkedin.com/jobs/view/4496792041",
+  "base": 62,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "AWS",
+   "GraphQL",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Python",
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "Check - UK hybrid; remote considered for strong international candidates",
+  "src": "LinkedIn",
+  "score": 66,
+  "rank": 42,
+  "why": "Stack overlap: TypeScript, Node.js, React, AWS, GraphQL; senior level fits 7+ years."
+ },
+ {
+  "id": "4466211169",
+  "title": "Senior Fullstack Engineer (f/m/d)",
+  "co": "Upvest",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-11-21",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4466211169",
+  "li": "https://www.linkedin.com/jobs/view/4466211169",
+  "base": 56,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "React",
+   "SQL",
+   "Docker",
+   "Event-driven",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "Java",
+   "Kotlin",
+   "Go"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 66,
+  "rank": 43,
+  "why": "Stack overlap: TypeScript, React, SQL, Docker, Event-driven; fintech background (Coolbet, TEZ); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4493892700",
+  "title": "Senior Product Engineer (TS/NodeJS/Vue)",
+  "co": "n8n",
+  "loc": "Estonia",
+  "wm": "Remote",
+  "date": "2026-11-27",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4493892700",
+  "li": "https://www.linkedin.com/jobs/view/4493892700",
+  "base": 56,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "Vue.js",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 66,
+  "rank": 44,
+  "why": "Stack overlap: TypeScript, Node.js, React, Vue.js; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4445744636",
+  "title": "Senior Software Engineer",
+  "co": "Sony Music Entertainment",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-10",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4445744636",
+  "li": "https://www.linkedin.com/jobs/view/4445744636",
+  "base": 54,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "React",
+   "JavaScript",
+   "SQL",
+   "Kafka",
+   "Elasticsearch",
+   "AWS",
+   "REST APIs"
+  ],
+  "dm": [
+   "payments"
+  ],
+  "gaps": [
+   "Python"
+  ],
+  "flags": "Check: 18+ years mentioned",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 64,
+  "rank": 45,
+  "why": "Stack overlap: TypeScript, React, SQL, Kafka, Elasticsearch, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4490353476",
+  "title": "Backend Engineer",
+  "co": "Monese",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-11-12",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4490353476",
+  "li": "https://www.linkedin.com/jobs/view/4490353476",
+  "base": 54,
+  "v": "PAY",
+  "m": [
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "Kafka",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "REST APIs",
+   "Microservices"
+  ],
+  "dm": [
+   "payments",
+   "fintech"
+  ],
+  "gaps": [
+   "Java",
+   "TDD"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 64,
+  "rank": 46,
+  "why": "Stack overlap: SQL, PostgreSQL, Redis, Kafka, Docker, Kubernetes; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); you can take it from Estonia."
+ },
+ {
+  "id": "4488401898",
+  "title": "Senior Software Engineer",
+  "co": "Parloa",
+  "loc": "Berlin, Germany",
+  "wm": "On-site / not stated",
+  "date": "2026-11-28",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/parloa/c8ad0eac-c5bb-4ae1-9839-6c532118bef7/application",
+  "li": "https://www.linkedin.com/jobs/view/4488401898",
+  "base": 74,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "Kafka",
+   "Kubernetes",
+   "AWS",
+   "Microservices",
+   "Event-driven",
+   "MongoDB"
+  ],
+  "dm": [
+   "transactions",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Go",
+   "GCP",
+   "Azure"
+  ],
+  "flags": "",
+  "el": "No - on-site Berlin (German work permit)",
+  "src": "LinkedIn",
+  "score": 64,
+  "rank": 47,
+  "why": "Stack overlap: TypeScript, Node.js, React, Kafka, Kubernetes, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4481129350",
+  "title": "Senior Software Engineer - Rules Platform",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "Hybrid",
+  "date": "2026-11-12",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4481129350",
+  "li": "https://www.linkedin.com/jobs/view/4481129350",
+  "base": 53,
+  "v": "PAY",
+  "m": [
+   "SQL",
+   "Kafka"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "Kotlin"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia (hybrid)",
+  "src": "LinkedIn",
+  "score": 63,
+  "rank": 48,
+  "why": "Stack overlap: SQL, Kafka; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4479380667",
+  "title": "Senior Software Engineer - Send High Volume",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-28",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4479380667",
+  "li": "https://www.linkedin.com/jobs/view/4479380667",
+  "base": 53,
+  "v": "PAY",
+  "m": [
+   "SQL",
+   "Kafka"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "Go"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 63,
+  "rank": 49,
+  "why": "Stack overlap: SQL, Kafka; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4356407405",
+  "title": "Senior Software Engineer (f/m/d)",
+  "co": "Upvest",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-11-13",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4356407405",
+  "li": "https://www.linkedin.com/jobs/view/4356407405",
+  "base": 52,
+  "v": "FS",
+  "m": [
+   "SQL",
+   "PostgreSQL",
+   "Kafka",
+   "Docker",
+   "Kubernetes",
+   "Microservices",
+   "Event-driven"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "Go"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 62,
+  "rank": 50,
+  "why": "Stack overlap: SQL, PostgreSQL, Kafka, Docker, Kubernetes, Microservices; fintech background (Coolbet, TEZ); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4483442560",
+  "title": "Senior Engineer (Data Platform)",
+  "co": "Luminor Group",
+  "loc": "Tallinn",
+  "wm": "Hybrid",
+  "date": "2026-11-20",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4483442560",
+  "li": "https://www.linkedin.com/jobs/view/4483442560",
+  "base": 52,
+  "v": "BE",
+  "m": [
+   "SQL",
+   "Kafka",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "Event-driven"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "Go",
+   "GCP",
+   "Azure"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia (hybrid)",
+  "src": "LinkedIn",
+  "score": 62,
+  "rank": 51,
+  "why": "Stack overlap: SQL, Kafka, Docker, Kubernetes, AWS, Event-driven; fintech background (Coolbet, TEZ); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4473747328",
+  "title": "Back-End Software Engineer",
+  "co": "Scoro",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4473747328",
+  "li": "https://www.linkedin.com/jobs/view/4473747328",
+  "base": 52,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "React",
+   "JavaScript",
+   "SQL",
+   "Redis",
+   "Elasticsearch",
+   "GraphQL",
+   "Vue.js",
+   "CI/CD",
+   "PHP"
+  ],
+  "dm": [],
+  "gaps": [
+   "Go",
+   "Angular",
+   "TDD"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 62,
+  "rank": 52,
+  "why": "Stack overlap: TypeScript, React, SQL, Redis, Elasticsearch, GraphQL; you can take it from Estonia."
+ },
+ {
+  "id": "4318916620",
+  "title": "Software Engineer",
+  "co": "SISU GROUP",
+  "loc": "Tallinn",
+  "wm": "Remote",
+  "date": "2026-11-27",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4318916620",
+  "li": "https://www.linkedin.com/jobs/view/4318916620",
+  "base": 52,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL"
+  ],
+  "dm": [
+   "iGaming"
+  ],
+  "gaps": [
+   "GCP",
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 62,
+  "rank": 53,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL; iGaming domain match (bonus, wagering, wallets); you can take it from Estonia."
+ },
+ {
+  "id": "4485851364",
+  "title": "Senior Engineer I, Payments Engineering",
+  "co": "Checkout.com",
+  "loc": "Tallinn",
+  "wm": "Hybrid",
+  "date": "2026-11-27",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4485851364",
+  "li": "https://www.linkedin.com/jobs/view/4485851364",
+  "base": 52,
+  "v": "PAY",
+  "m": [
+   "Microservices"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "transactions",
+   "fraud/risk"
+  ],
+  "gaps": [],
+  "flags": "",
+  "el": "Yes - Estonia (hybrid)",
+  "src": "LinkedIn",
+  "score": 62,
+  "rank": 54,
+  "why": "Stack overlap: Microservices; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4445996573",
+  "title": "Senior Software Engineer CCIP",
+  "co": "Chainlink Labs",
+  "loc": "Ireland / Greece (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-03",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/chainlink-labs/8485e325-111f-4370-b3c6-0ed95872144f",
+  "li": "https://www.linkedin.com/jobs/view/4445996573",
+  "base": 58,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Docker"
+  ],
+  "dm": [
+   "fintech",
+   "transactions",
+   "fraud/risk",
+   "trading/crypto"
+  ],
+  "gaps": [
+   "Go",
+   "Rust"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 62,
+  "rank": 55,
+  "why": "Stack overlap: TypeScript, Docker; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years."
+ },
+ {
+  "id": "4490879971",
+  "title": "Full Stack Software Engineer (4/5), Avatar Engineering - 24-month fixed term",
+  "co": "Netflix",
+  "loc": "Tartu, Estonia",
+  "wm": "On-site / not stated",
+  "date": "2026-11-18",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4490879971",
+  "li": "https://www.linkedin.com/jobs/view/4490879971",
+  "base": 51,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Kafka"
+  ],
+  "dm": [],
+  "gaps": [
+   "Java"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 61,
+  "rank": 56,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Kafka; you can take it from Estonia."
+ },
+ {
+  "id": "4484429092",
+  "title": "Senior Software Engineer, Payments",
+  "co": "GoodLeap",
+  "loc": "Roseville, CA (Hybrid)",
+  "wm": "Hybrid",
+  "date": "2026-11-19",
+  "sal": "",
+  "apply": "https://jobs.lever.co/goodleap/be9819cc-37c5-4874-94e4-7d698ea23a94/apply",
+  "li": "https://www.linkedin.com/jobs/view/4484429092",
+  "base": 71,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "AWS",
+   "REST APIs",
+   "Microservices"
+  ],
+  "dm": [
+   "payments",
+   "fintech"
+  ],
+  "gaps": [],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 61,
+  "rank": 57,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4484733015",
+  "title": "Senior Software Engineer",
+  "co": "Heritage Holdings",
+  "loc": "Spain (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-01",
+  "sal": "",
+  "apply": "https://job-boards.eu.greenhouse.io/heritageholdings/jobs/4407378101",
+  "li": "https://www.linkedin.com/jobs/view/4484733015",
+  "base": 57,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "GraphQL"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 61,
+  "rank": 58,
+  "why": "Stack overlap: TypeScript, Node.js, React, GraphQL; fintech background (Coolbet, TEZ); senior level fits 7+ years."
+ },
+ {
+  "id": "4474478922",
+  "title": "Senior Software Engineer",
+  "co": "SteadyIQ",
+  "loc": "United States (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-12",
+  "sal": "",
+  "apply": "https://steadyiq.odoo.com/jobs/senior-software-engineer-4",
+  "li": "https://www.linkedin.com/jobs/view/4474478922",
+  "base": 70,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "Kafka",
+   "Elasticsearch",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "Microservices",
+   "Next.js",
+   "MongoDB",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Python",
+   "Jest/Cypress/Playwright",
+   "RabbitMQ"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 60,
+  "rank": 59,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Redis; senior level fits 7+ years."
+ },
+ {
+  "id": "4487850081",
+  "title": "Senior Payments Engineer - Ledger & Backend Systems (Fintech)",
+  "co": "MaxIT Consulting",
+  "loc": "Madrid (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-12",
+  "sal": "",
+  "apply": "https://maxit-consulting-jobs.careers-page.com/jobs/0bb52caf-a67c-4e61-8d40-21ed41058910",
+  "li": "https://www.linkedin.com/jobs/view/4487850081",
+  "base": 56,
+  "v": "PAY",
+  "m": [
+   "SQL",
+   "Event-driven"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "iGaming",
+   "reconciliation",
+   "transactions",
+   "ledger",
+   "trading/crypto"
+  ],
+  "gaps": [
+   "Ruby"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 60,
+  "rank": 60,
+  "why": "Stack overlap: SQL, Event-driven; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); iGaming domain match (bonus, wagering, wallets); senior level fits 7+ years."
+ },
+ {
+  "id": "4497698026",
+  "title": "Senior Full-Stack Engineer - Core Engine",
+  "co": "Taktile",
+  "loc": "London (Hybrid)",
+  "wm": "Hybrid",
+  "date": "2026-12-03",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/taktile/c9d47dd2-3252-4266-a581-b9d1b46e9297/application",
+  "li": "https://www.linkedin.com/jobs/view/4497698026",
+  "base": 70,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "AWS",
+   "REST APIs",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Python",
+   "DynamoDB"
+  ],
+  "flags": "",
+  "el": "No - UK right to work",
+  "src": "LinkedIn",
+  "score": 60,
+  "rank": 61,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, AWS; fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years."
+ },
+ {
+  "id": "4196512818",
+  "title": "Senior Full-Stack Developer (Rif. 2025-116)",
+  "co": "ai.esra",
+  "loc": "Rome, Italy",
+  "wm": "On-site / not stated",
+  "date": "2026-11-17",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4196512818",
+  "li": "https://www.linkedin.com/jobs/view/4196512818",
+  "base": 55,
+  "v": "FS",
+  "m": [
+   "Node.js",
+   "React",
+   "JavaScript",
+   "Docker",
+   "CI/CD"
+  ],
+  "dm": [
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "Go",
+   "C#/.NET",
+   "Rust",
+   "Angular"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 59,
+  "rank": 62,
+  "why": "Stack overlap: Node.js, React, Docker; senior level fits 7+ years."
+ },
+ {
+  "id": "4490717225",
+  "title": "Senior Software Engineer",
+  "co": "Apostra",
+  "loc": "United States (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-19",
+  "sal": "",
+  "apply": "https://ats.rippling.com/scope3pbc/jobs/187a53cd-31db-4f27-9201-4deadc56de6f",
+  "li": "https://www.linkedin.com/jobs/view/4490717225",
+  "base": 69,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Redis",
+   "AWS",
+   "REST APIs",
+   "Event-driven"
+  ],
+  "dm": [
+   "transactions"
+  ],
+  "gaps": [
+   "GCP"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 59,
+  "rank": 63,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Redis; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4491432839",
+  "title": "Software Engineer, Banking",
+  "co": "OnePay",
+  "loc": "United States (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-19",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/oneapp/18b45262-c4d8-4cbe-b773-f552c38223fa",
+  "li": "https://www.linkedin.com/jobs/view/4491432839",
+  "base": 69,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "Kubernetes",
+   "AWS",
+   "Microservices"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "fraud/risk",
+   "ledger",
+   "trading/crypto"
+  ],
+  "gaps": [
+   "Go"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 59,
+  "rank": 64,
+  "why": "Stack overlap: TypeScript, Node.js, React, Kubernetes, AWS, Microservices; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard)."
+ },
+ {
+  "id": "4483290270",
+  "title": "Senior Software Engineer, Consumer Facing Web Products",
+  "co": "NerdWallet",
+  "loc": "United States (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/nerdwallet/169520fe-ff5f-436b-9c1f-8860186e5633",
+  "li": "https://www.linkedin.com/jobs/view/4483290270",
+  "base": 69,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "React",
+   "SQL",
+   "AWS",
+   "GraphQL",
+   "REST APIs",
+   "Next.js",
+   "CI/CD"
+  ],
+  "dm": [
+   "wallets",
+   "fintech",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "GCP"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 59,
+  "rank": 65,
+  "why": "Stack overlap: TypeScript, React, SQL, AWS, GraphQL, Next.js; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years."
+ },
+ {
+  "id": "4489470348",
+  "title": "Senior Software Engineer - Digital Workplace",
+  "co": "Canonical",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-12-01",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4489470348",
+  "li": "https://www.linkedin.com/jobs/view/4489470348",
+  "base": 49,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Kubernetes"
+  ],
+  "dm": [],
+  "gaps": [
+   "Go"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 59,
+  "rank": 66,
+  "why": "Stack overlap: TypeScript, React, SQL, PostgreSQL, Kubernetes; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4489982650",
+  "title": "Senior Full Stack Engineer (Reach)",
+  "co": "Smartly",
+  "loc": "Helsinki, Finland",
+  "wm": "Hybrid",
+  "date": "2026-12-03",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4489982650",
+  "li": "https://www.linkedin.com/jobs/view/4489982650",
+  "base": 55,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React"
+  ],
+  "dm": [
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Go"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 59,
+  "rank": 67,
+  "why": "Stack overlap: TypeScript, Node.js, React; senior level fits 7+ years."
+ },
+ {
+  "id": "4497304114",
+  "title": "Senior AI Product Engineer (Backend/Fullstack)",
+  "co": "Modulos",
+  "loc": "Denmark (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-03",
+  "sal": "",
+  "apply": "https://www.modulos.ai/mcp/",
+  "li": "https://www.linkedin.com/jobs/view/4497304114",
+  "base": 55,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "SQL",
+   "PostgreSQL",
+   "Docker",
+   "Kubernetes",
+   "Microservices",
+   "Vue.js",
+   "CI/CD"
+  ],
+  "dm": [
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Python",
+   "Azure",
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 59,
+  "rank": 68,
+  "why": "Stack overlap: TypeScript, SQL, PostgreSQL, Docker, Kubernetes, Microservices; senior level fits 7+ years."
+ },
+ {
+  "id": "4471965811",
+  "title": "Senior Back-End Engineer (Europe, Middle East)",
+  "co": "Cornerstone Global Partners",
+  "loc": "Remote (Europe or Middle East)",
+  "wm": "Remote",
+  "date": "2026-11-19",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4471965811",
+  "li": "https://www.linkedin.com/jobs/view/4471965811",
+  "base": 48,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "SQL",
+   "PostgreSQL",
+   "Elasticsearch",
+   "AWS",
+   "GraphQL",
+   "Event-driven"
+  ],
+  "dm": [],
+  "gaps": [
+   "Java",
+   "Go",
+   "C#/.NET",
+   "Python",
+   "Terraform"
+  ],
+  "flags": "Check: 14+ years mentioned",
+  "el": "Yes - remote Europe/Middle East",
+  "src": "LinkedIn",
+  "score": 58,
+  "rank": 69,
+  "why": "Stack overlap: TypeScript, Node.js, SQL, PostgreSQL, Elasticsearch, AWS; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "3866967890",
+  "title": "Lead Developer",
+  "co": "Reaktor",
+  "loc": "Turku, Finland",
+  "wm": "Hybrid",
+  "date": "2026-11-23",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/3866967890",
+  "li": "https://www.linkedin.com/jobs/view/3866967890",
+  "base": 54,
+  "v": "LEAD",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Java",
+   "Kotlin",
+   "Scala"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 58,
+  "rank": 70,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL; seniority: led a 5-engineer team at Folio3."
+ },
+ {
+  "id": "4403993020",
+  "title": "Senior Product Engineer - Rules Platform",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-23",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4403993020",
+  "li": "https://www.linkedin.com/jobs/view/4403993020",
+  "base": 48,
+  "v": "PAY",
+  "m": [
+   "SQL",
+   "Kafka"
+  ],
+  "dm": [
+   "payments",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "Kotlin"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 58,
+  "rank": 71,
+  "why": "Stack overlap: SQL, Kafka; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4493389802",
+  "title": "Senior Full Stack Engineer",
+  "co": "Oddball",
+  "loc": "United States (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "",
+  "apply": "https://job-boards.greenhouse.io/oddball/jobs/8210661003",
+  "li": "https://www.linkedin.com/jobs/view/4493389802",
+  "base": 68,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "AWS",
+   "MongoDB",
+   "CI/CD"
+  ],
+  "dm": [
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 58,
+  "rank": 72,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, AWS; senior level fits 7+ years."
+ },
+ {
+  "id": "4490410878",
+  "title": "Senior Web Application Architect",
+  "co": "Remobi",
+  "loc": "European Union (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-19",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4490410878",
+  "li": "https://www.linkedin.com/jobs/view/4490410878",
+  "base": 50,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "AWS",
+   "REST APIs",
+   "Next.js",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "C#/.NET",
+   "Azure"
+  ],
+  "flags": "10+ yrs asked",
+  "el": "Likely - remote EU",
+  "src": "LinkedIn",
+  "score": 57,
+  "rank": 73,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, AWS, Next.js; senior level fits 7+ years."
+ },
+ {
+  "id": "4481806679",
+  "title": "Senior FullStack Developer (Moonberg)",
+  "co": "G2i",
+  "loc": "Remote - International",
+  "wm": "Remote",
+  "date": "2026-11-28",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4481806679",
+  "li": "https://www.linkedin.com/jobs/view/4481806679",
+  "base": 47,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript"
+  ],
+  "dm": [
+   "wallets",
+   "trading/crypto"
+  ],
+  "gaps": [],
+  "flags": "10+ yrs asked",
+  "el": "Yes - remote international",
+  "src": "LinkedIn",
+  "score": 57,
+  "rank": 74,
+  "why": "Stack overlap: TypeScript, Node.js, React; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4494201225",
+  "title": "Staff Platform Engineer, Agentic Engineering",
+  "co": "n8n",
+  "loc": "Estonia",
+  "wm": "Remote",
+  "date": "2026-12-02",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4494201225",
+  "li": "https://www.linkedin.com/jobs/view/4494201225",
+  "base": 47,
+  "v": "LEAD",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "JavaScript"
+  ],
+  "dm": [
+   "fraud/risk"
+  ],
+  "gaps": [],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 57,
+  "rank": 75,
+  "why": "Stack overlap: TypeScript, Node.js; seniority: led a 5-engineer team at Folio3; you can take it from Estonia."
+ },
+ {
+  "id": "4370685130",
+  "title": "Senior Software Engineer - Payment Processing Platform",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-18",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4370685130",
+  "li": "https://www.linkedin.com/jobs/view/4370685130",
+  "base": 46,
+  "v": "PAY",
+  "m": [
+   "SQL",
+   "Microservices"
+  ],
+  "dm": [
+   "payments",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java",
+   "Go"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 56,
+  "rank": 76,
+  "why": "Stack overlap: SQL, Microservices; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4490479459",
+  "title": "Senior Fullstack Engineer",
+  "co": "Matchtech",
+  "loc": "London Area, United Kingdom (On-site)",
+  "wm": "On-site",
+  "date": "2026-11-19",
+  "sal": "GBP 100K-120K/yr",
+  "apply": "https://www.linkedin.com/jobs/view/4490479459",
+  "li": "https://www.linkedin.com/jobs/view/4490479459",
+  "base": 66,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Kafka",
+   "AWS",
+   "Event-driven",
+   "Next.js",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "GCP",
+   "Azure",
+   "RabbitMQ"
+  ],
+  "flags": "",
+  "el": "No - UK right to work",
+  "src": "LinkedIn",
+  "score": 56,
+  "rank": 77,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Kafka; senior level fits 7+ years."
+ },
+ {
+  "id": "4475453251",
+  "title": "Senior Software Developer - Fraud Risk",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-20",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4475453251",
+  "li": "https://www.linkedin.com/jobs/view/4475453251",
+  "base": 46,
+  "v": "PAY",
+  "m": [
+   "Kafka",
+   "Event-driven"
+  ],
+  "dm": [
+   "payments",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Java"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 56,
+  "rank": 78,
+  "why": "Stack overlap: Kafka, Event-driven; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4494656309",
+  "title": "Senior Software Engineer - Data Platform",
+  "co": "Microsoft",
+  "loc": "Estonia",
+  "wm": "On-site / not stated",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4494656309",
+  "li": "https://www.linkedin.com/jobs/view/4494656309",
+  "base": 46,
+  "v": "BE",
+  "m": [
+   "Node.js",
+   "JavaScript",
+   "SQL",
+   "REST APIs"
+  ],
+  "dm": [],
+  "gaps": [
+   "Java",
+   "C#/.NET",
+   "Azure"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 56,
+  "rank": 79,
+  "why": "Stack overlap: Node.js, SQL; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4496204846",
+  "title": "Senior Backend Engineer, Payments",
+  "co": "Day One Partners",
+  "loc": "United States (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-01",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4496204846",
+  "li": "https://www.linkedin.com/jobs/view/4496204846",
+  "base": 66,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "SQL",
+   "PostgreSQL",
+   "MongoDB",
+   "CI/CD"
+  ],
+  "dm": [
+   "payments",
+   "reconciliation",
+   "transactions"
+  ],
+  "gaps": [],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 56,
+  "rank": 80,
+  "why": "Stack overlap: TypeScript, Node.js, SQL, PostgreSQL, MongoDB; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4479392409",
+  "title": "Sr. Software Engineer - Front-End (PST/MST only)",
+  "co": "Lively, Inc.",
+  "loc": "Salt Lake City, UT (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-02",
+  "sal": "",
+  "apply": "https://grnh.se/436rs4m54us",
+  "li": "https://www.linkedin.com/jobs/view/4479392409",
+  "base": 66,
+  "v": "FE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "PostgreSQL",
+   "AWS"
+  ],
+  "dm": [
+   "transactions"
+  ],
+  "gaps": [],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 56,
+  "rank": 81,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4495237715",
+  "title": "Senior Full Stack Engineer at Willow Pays",
+  "co": "MeeBoss",
+  "loc": "United States (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "",
+  "apply": "https://meeboss.com/job-seeker/job",
+  "li": "https://www.linkedin.com/jobs/view/4495237715",
+  "base": 65,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React"
+  ],
+  "dm": [
+   "payments",
+   "fintech",
+   "transactions"
+  ],
+  "gaps": [],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 55,
+  "rank": 82,
+  "why": "Stack overlap: TypeScript, Node.js, React; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4489641473",
+  "title": "Senior Software Engineer - MAAS",
+  "co": "Canonical",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-12-02",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4489641473",
+  "li": "https://www.linkedin.com/jobs/view/4489641473",
+  "base": 45,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "React",
+   "Docker",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Go"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 55,
+  "rank": 83,
+  "why": "Stack overlap: TypeScript, React, Docker; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4480743814",
+  "title": "Senior Backend Engineer - Contacts",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-12-02",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4480743814",
+  "li": "https://www.linkedin.com/jobs/view/4480743814",
+  "base": 45,
+  "v": "PAY",
+  "m": [
+   "SQL",
+   "REST APIs"
+  ],
+  "dm": [
+   "payments",
+   "fintech"
+  ],
+  "gaps": [
+   "Java",
+   "Go",
+   "TDD"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 55,
+  "rank": 84,
+  "why": "Stack overlap: SQL; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4480047704",
+  "title": "Senior Software Engineer",
+  "co": "Veriff",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-12",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4480047704",
+  "li": "https://www.linkedin.com/jobs/view/4480047704",
+  "base": 44,
+  "v": "FS",
+  "m": [
+   "React",
+   "SQL",
+   "REST APIs",
+   "Event-driven",
+   "CI/CD"
+  ],
+  "dm": [],
+  "gaps": [
+   "Go"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 54,
+  "rank": 85,
+  "why": "Stack overlap: React, SQL, Event-driven; senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4494401887",
+  "title": "Senior/Staff Backend Engineer",
+  "co": "Brick",
+  "loc": "Chicago, IL or San Francisco, CA (Hybrid)",
+  "wm": "Hybrid",
+  "date": "2026-11-26",
+  "sal": "",
+  "apply": "https://grnh.se/n3xv77kb9us",
+  "li": "https://www.linkedin.com/jobs/view/4494401887",
+  "base": 64,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "SQL",
+   "PostgreSQL",
+   "AWS",
+   "Event-driven"
+  ],
+  "dm": [
+   "payments",
+   "reconciliation",
+   "ledger"
+  ],
+  "gaps": [
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 54,
+  "rank": 86,
+  "why": "Stack overlap: TypeScript, Node.js, SQL, PostgreSQL, AWS, Event-driven; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); seniority: led a 5-engineer team at Folio3."
+ },
+ {
+  "id": "4495400918",
+  "title": "Senior Full Stack Software Engineer",
+  "co": "Abacus Insights",
+  "loc": "United States (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-03",
+  "sal": "",
+  "apply": "https://grnh.se/5bso2mjc2us",
+  "li": "https://www.linkedin.com/jobs/view/4495400918",
+  "base": 64,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "REST APIs",
+   "CI/CD"
+  ],
+  "dm": [
+   "payments",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Python",
+   "GCP",
+   "Azure",
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 54,
+  "rank": 87,
+  "why": "Stack overlap: TypeScript, Node.js, React, Docker, Kubernetes, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years."
+ },
+ {
+  "id": "4498161915",
+  "title": "Senior Node.js Developer (UK)",
+  "co": "Flosum",
+  "loc": "United Kingdom (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-03",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4498161915",
+  "li": "https://www.linkedin.com/jobs/view/4498161915",
+  "base": 64,
+  "v": "BE",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "SQL",
+   "Docker",
+   "AWS",
+   "REST APIs",
+   "Event-driven",
+   "Vue.js",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "GCP",
+   "Azure"
+  ],
+  "flags": "",
+  "el": "No - UK right to work",
+  "src": "LinkedIn",
+  "score": 54,
+  "rank": 88,
+  "why": "Stack overlap: TypeScript, Node.js, SQL, Docker, AWS, Event-driven; fintech background (Coolbet, TEZ); senior level fits 7+ years."
+ },
+ {
+  "id": "IND:aa4c6w8jcwsd",
+  "title": "Senior Software Engineer - Stealth Startup (Founding)",
+  "co": "Landlord Tools AI",
+  "loc": "Remote (US only)",
+  "wm": "Remote",
+  "date": "2026-11-12",
+  "sal": "USD 128K-155K/yr",
+  "apply": "https://to.indeed.com/aa4c6w8jcwsd",
+  "base": 63,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "SQL",
+   "AWS",
+   "REST APIs"
+  ],
+  "dm": [
+   "payments",
+   "fintech"
+  ],
+  "gaps": [
+   "LLM agents",
+   "Python"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "li": "https://to.indeed.com/aa4c6w8jcwsd",
+  "src": "Indeed",
+  "score": 53,
+  "rank": 89,
+  "why": "Stack overlap: TypeScript, React, SQL, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years."
+ },
+ {
+  "id": "4492206455",
+  "title": "Senior Software Engineer",
+  "co": "WebBank",
+  "loc": "Salt Lake City, UT (Hybrid)",
+  "wm": "Hybrid",
+  "date": "2026-11-19",
+  "sal": "",
+  "apply": "https://recruiting.adp.com/srccar/public/RTI.home",
+  "li": "https://www.linkedin.com/jobs/view/4492206455",
+  "base": 63,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "AWS"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 53,
+  "rank": 90,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, AWS; fintech background (Coolbet, TEZ); senior level fits 7+ years."
+ },
+ {
+  "id": "4491152111",
+  "title": "Senior Full Stack Engineer - ClickStack",
+  "co": "ClickHouse",
+  "loc": "London or Amsterdam (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-19",
+  "sal": "USD 170K-250K/yr",
+  "apply": "https://jobs.ashbyhq.com/clickhouse/00d30b77-5f95-4ae3-be98-b1c8319bcdce/application",
+  "li": "https://www.linkedin.com/jobs/view/4491152111",
+  "base": 63,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "JavaScript",
+   "SQL",
+   "Docker",
+   "Kubernetes",
+   "Next.js",
+   "PHP"
+  ],
+  "dm": [],
+  "gaps": [
+   "Python",
+   "Rust",
+   "Datadog/Grafana"
+  ],
+  "flags": "",
+  "el": "No - UK right to work",
+  "src": "LinkedIn",
+  "score": 53,
+  "rank": 91,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, Docker, Kubernetes; senior level fits 7+ years."
+ },
+ {
+  "id": "4494920676",
+  "title": "Senior Software Engineer",
+  "co": "Spectrum IT Recruitment",
+  "loc": "London Area, United Kingdom (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-26",
+  "sal": "GBP 80K-90K/yr",
+  "apply": "https://www.linkedin.com/jobs/view/4494920676",
+  "li": "https://www.linkedin.com/jobs/view/4494920676",
+  "base": 63,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "AWS",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "Python",
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "No - UK right to work",
+  "src": "LinkedIn",
+  "score": 53,
+  "rank": 92,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, AWS; fintech background (Coolbet, TEZ); senior level fits 7+ years."
+ },
+ {
+  "id": "4495957996",
+  "title": "Senior AI Software Engineer",
+  "co": "Aveni",
+  "loc": "United Kingdom (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-30",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/aveni/c8aa561a-d197-46c1-8028-3b704872e484",
+  "li": "https://www.linkedin.com/jobs/view/4495957996",
+  "base": 63,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "AWS",
+   "Microservices",
+   "Event-driven",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "DynamoDB"
+  ],
+  "flags": "",
+  "el": "No - UK right to work",
+  "src": "LinkedIn",
+  "score": 53,
+  "rank": 93,
+  "why": "Stack overlap: TypeScript, Node.js, React, AWS, Microservices, Event-driven; fintech background (Coolbet, TEZ); senior level fits 7+ years."
+ },
+ {
+  "id": "4496290448",
+  "title": "FullStack Engineer",
+  "co": "Wolt",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-12-01",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4496290448",
+  "li": "https://www.linkedin.com/jobs/view/4496290448",
+  "base": 43,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "MongoDB"
+  ],
+  "dm": [],
+  "gaps": [
+   "Python",
+   "Jest/Cypress/Playwright"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 53,
+  "rank": 94,
+  "why": "Stack overlap: TypeScript, Node.js, React, MongoDB; you can take it from Estonia."
+ },
+ {
+  "id": "4491419651",
+  "title": "Senior Full Stack Engineer",
+  "co": "Dawn Security AI",
+  "loc": "New York, NY (On-site)",
+  "wm": "On-site",
+  "date": "2026-11-19",
+  "sal": "",
+  "apply": "https://apply.workable.com/dawn/j/F6CB84EF5A/",
+  "li": "https://www.linkedin.com/jobs/view/4491419651",
+  "base": 62,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Kafka",
+   "REST APIs",
+   "Event-driven"
+  ],
+  "dm": [],
+  "gaps": [
+   "GCP",
+   "Jest/Cypress/Playwright",
+   "RabbitMQ"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 52,
+  "rank": 95,
+  "why": "Stack overlap: TypeScript, Node.js, React, SQL, PostgreSQL, Kafka; senior level fits 7+ years."
+ },
+ {
+  "id": "4491892884",
+  "title": "Senior Software Engineer, Payments",
+  "co": "Pebl",
+  "loc": "Palo Alto, CA (Hybrid)",
+  "wm": "Hybrid",
+  "date": "2026-11-19",
+  "sal": "USD 160K-197K/yr",
+  "apply": "https://jobs.ashbyhq.com/pebl/28080790-a952-4230-94b3-ec70e95a022d/application",
+  "li": "https://www.linkedin.com/jobs/view/4491892884",
+  "base": 62,
+  "v": "PAY",
+  "m": [
+   "TypeScript",
+   "React",
+   "SQL",
+   "PostgreSQL",
+   "Kubernetes",
+   "AWS"
+  ],
+  "dm": [
+   "payments",
+   "fraud/risk"
+  ],
+  "gaps": [
+   "Go",
+   "Ruby"
+  ],
+  "flags": "",
+  "el": "No - US work authorization",
+  "src": "LinkedIn",
+  "score": 52,
+  "rank": 96,
+  "why": "Stack overlap: TypeScript, React, SQL, PostgreSQL, Kubernetes, AWS; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); fraud/risk tooling experience (TEZ portal, fraud dashboard); senior level fits 7+ years."
+ },
+ {
+  "id": "4486053998",
+  "title": "Senior Software Engineer - Cloud Platform",
+  "co": "Wise",
+  "loc": "Tallinn",
+  "wm": "On-site / not stated",
+  "date": "2026-11-25",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4486053998",
+  "li": "https://www.linkedin.com/jobs/view/4486053998",
+  "base": 42,
+  "v": "BE",
+  "m": [
+   "Kubernetes",
+   "AWS",
+   "Microservices"
+  ],
+  "dm": [
+   "payments"
+  ],
+  "gaps": [
+   "Go",
+   "Terraform"
+  ],
+  "flags": "",
+  "el": "Yes - Estonia",
+  "src": "LinkedIn",
+  "score": 52,
+  "rank": 97,
+  "why": "Stack overlap: Kubernetes, AWS, Microservices; payments/wallet domain like your Coolbet work (200+ providers, 15+ markets); senior level fits 7+ years; you can take it from Estonia."
+ },
+ {
+  "id": "4283029079",
+  "title": "Software Engineer",
+  "co": "Nordnet Bank AB",
+  "loc": "Stockholm, Sweden",
+  "wm": "On-site / not stated",
+  "date": "2026-11-29",
+  "sal": "",
+  "apply": "https://www.linkedin.com/jobs/view/4283029079",
+  "li": "https://www.linkedin.com/jobs/view/4283029079",
+  "base": 48,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "Java"
+  ],
+  "flags": "",
+  "el": "Check",
+  "src": "LinkedIn",
+  "score": 52,
+  "rank": 98,
+  "why": "Stack overlap: TypeScript, Node.js, React; fintech background (Coolbet, TEZ)."
+ },
+ {
+  "id": "4495975317",
+  "title": "Senior Software Engineer",
+  "co": "Aveni",
+  "loc": "United Kingdom (Remote)",
+  "wm": "Remote",
+  "date": "2026-11-30",
+  "sal": "",
+  "apply": "https://jobs.ashbyhq.com/aveni/2d6f8852-bd1c-4dbf-8348-cd2fe4791d7d",
+  "li": "https://www.linkedin.com/jobs/view/4495975317",
+  "base": 62,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "AWS",
+   "Microservices",
+   "Event-driven"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "DynamoDB"
+  ],
+  "flags": "",
+  "el": "No - UK right to work",
+  "src": "LinkedIn",
+  "score": 52,
+  "rank": 99,
+  "why": "Stack overlap: TypeScript, Node.js, React, AWS, Microservices, Event-driven; fintech background (Coolbet, TEZ); senior level fits 7+ years."
+ },
+ {
+  "id": "4495836224",
+  "title": "Senior Software Engineer",
+  "co": "Twinkl Ltd.",
+  "loc": "United Kingdom (Remote)",
+  "wm": "Remote",
+  "date": "2026-12-01",
+  "sal": "GBP 60K-85K/yr",
+  "apply": "https://twinkl.tribepad.com/members/modules/job/detail.php",
+  "li": "https://www.linkedin.com/jobs/view/4495836224",
+  "base": 62,
+  "v": "FS",
+  "m": [
+   "TypeScript",
+   "Node.js",
+   "React",
+   "AWS",
+   "Microservices",
+   "Next.js",
+   "CI/CD"
+  ],
+  "dm": [
+   "fintech"
+  ],
+  "gaps": [
+   "Terraform",
+   "Jest/Cypress/Playwright",
+   "TDD",
+   "DynamoDB"
+  ],
+  "flags": "",
+  "el": "No - UK right to work",
+  "src": "LinkedIn",
+  "score": 52,
+  "rank": 100,
+  "why": "Stack overlap: TypeScript, Node.js, React, AWS, Microservices, Next.js; fintech background (Coolbet, TEZ); senior level fits 7+ years."
+ }
+]
