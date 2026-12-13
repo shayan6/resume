@@ -131,6 +131,75 @@ jobs/
 
 ---
 
+## 4b. How job search works
+
+### Search criteria
+
+- **Titles:** Senior Software Engineer, Senior Full Stack, Senior Backend
+  (Node.js), Senior Frontend (React), Staff/Lead engineer.
+- **Where:** Estonia (Tallinn/Tartu, on-site or hybrid), remote EU, remote
+  from anywhere. EU on-site is OK. Skip UK on-site, US-only, and jobs that
+  need local right to work (Sweden, Ireland and so on).
+- **Fresh only:** posted in the last 30 days (`CUTOFF` in `top100.py`).
+- **Good domains:** payments, wallets, fintech, transactions, fraud/risk,
+  iGaming.
+
+### Sources
+
+| Source | How |
+|---|---|
+| LinkedIn Jobs | Built-in browser, signed in as Shayan. Search a title plus location (Estonia, or European Union + Remote filter). Run `jobs/scraper.js` in the page: it clicks through each result card, reads title, company, location, work mode, salary, "About the job" text and apply link, scores it, and stores it in `localStorage.__cl_w`. LinkedIn rate-limits, so go slowly; jobs found but not scored go to `unscored.txt`. |
+| Single LinkedIn job | `jobs/an.js` scores the job currently open in the page. |
+| Indeed / Dice / ZipRecruiter | Claude's connectors (`search_jobs`, `get_job_details`). Results are added by hand to the `IND` list in `top100.py`. |
+| Remote-anywhere boards | Himalayas (himalayas.app/jobs, filter "worldwide"), We Work Remotely, Remote OK, Working Nomads. Read with WebFetch or the browser, then saved to `remote_rows.json` / `wwr.json`. Himalayas needs Shayan signed in. |
+| Company career pages | Ashby / Greenhouse / Lever links, stored in `known_apply.json`. |
+
+### Scoring (match %)
+
+The `analyze()` scorer ran inside the browser; its source was kept in
+`localStorage.__cl_fns`, which **is not in this repo**. Recreate it from the
+rules below if needed. For each job it returns:
+
+- **matched:** CV skills found in the description (TypeScript, Node.js,
+  React, SQL/PostgreSQL, Kafka, Redis, Elasticsearch, Docker, Kubernetes, AWS,
+  REST/GraphQL, microservices, event-driven, CI/CD, Next.js, Vue, PHP …)
+- **dom:** domain matches (payments, transactions, fintech, fraud/risk …)
+- **gaps:** required things Shayan lacks (Java, Go, C#/.NET, Python as main
+  language, Ruby, Elixir, Angular, GCP/Azure, Terraform …)
+- **flags:** for example "10+ yrs asked", or a non-English language required
+- **variant:** which CV focus to use: FS (full-stack), BE (backend), FE
+  (frontend), PAY (payments), LEAD (staff/lead)
+- **score:** 0–100. Higher for skill and domain overlap and senior level;
+  lower for gaps, a primary language Shayan doesn't use, and flags.
+
+Raw results are one line per job in `scored.txt`:
+`id|title|company|loc|date|score|variant|matched|domains|gaps|flags|work|yrs`.
+
+`top100.py` then:
+
+1. Pools LinkedIn, Indeed and remote-board jobs into one list.
+2. Sets eligibility (`el`): Yes - Estonia / Yes - remote anywhere /
+   Likely - remote EU / Check / No - US work authorization.
+3. Final score = base + eligibility points (Yes +10, Likely +7, Check +4,
+   No −10).
+4. Drops jobs older than 30 days, sorts by score, writes `top100.json` and
+   `top100.xlsx`.
+
+`build.py` makes the "Job Matches" workbook (75+ = strong, 60–74 = good) and
+drafts the tailored headline, summary, skills line and bullets per job.
+
+### Running a new search in a new session
+
+1. Get Shayan to sign in to LinkedIn and Himalayas in the built-in browser.
+2. Search each title and location, scrape and score (or use the connectors
+   for Indeed, Dice and ZipRecruiter).
+3. Update `TODAY` in `top100.py` / the scraper, then run `python3 top100.py`.
+4. Skip any job already in `submit_log.json` or the Claude Sheet.
+5. Make tailored CVs (section 4, step 3) and add the rows to a Claude Sheet
+   with Status "To apply".
+
+---
+
 ## 5. How applying works (browser automation)
 
 Claude uses the **built-in browser** in the Claude desktop app, where Shayan
