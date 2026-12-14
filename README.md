@@ -263,5 +263,3 @@ Update the sheet Status (and Notes), and optionally run
   Gaming, Evolution, Sportradar, Betclic, GAMING1, evoke, Relax Gaming,
   Starship and Bolt (Senior Backend; CV = `inj/033.js` /
   `033 … Bolt Senior Backend Engineer.pdf`).
-- **Bolt:** interview invitation for Senior Backend Engineer received
-  11 Dec 2026.
