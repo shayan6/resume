@@ -263,3 +263,11 @@ Update the sheet Status (and Notes), and optionally run
   Gaming, Evolution, Sportradar, Betclic, GAMING1, evoke, Relax Gaming,
   Starship and Bolt (Senior Backend; CV = `inj/033.js` /
   `033 … Bolt Senior Backend Engineer.pdf`).
+
+---
+
+## 7. Working on the Mac
+
+- Local clone: `~/Documents/claude code/resume` (branch `main`, remote `origin` = github.com/shayan6/resume).
+- Commits use Shayan Shaikh <shayanshaikh996@gmail.com> (set in this repo's git config).
+- To push from your own Terminal, sign in once with `gh auth login` (or use a personal access token as the password).
